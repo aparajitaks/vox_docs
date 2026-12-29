@@ -7,13 +7,13 @@
   "climax_word": {
     "word": "FREEZES.",
     "start_s": 29.545,
-    "end_s": 30.0,
+    "end_s": 30.18,
     "silence_cut_s": 29.465,
-    "silence_start_s": 30.0,
+    "silence_start_s": 30.18,
     "silence_end_s": 31.0,
-    "silence_duration_s": 1.0,
+    "silence_duration_s": 0.82,
     "frame_impact": 739,
-    "frame_silence_start": 750,
+    "frame_silence_start": 754,
     "frame_silence_end": 775
   },
   "beats": [
@@ -21,73 +21,73 @@
       "id": 1,
       "start_s": 0.0,
       "end_s": 3.2,
-      "vo_start_s": 0.141,
-      "vo_end_s": 3.077,
-      "text": "Whenever Middle East tensions flare, markets panic over one waterway."
+      "vo_start_s": 0.12,
+      "vo_end_s": 3.783,
+      "text": "When Gulf tensions rise, markets watch one strait."
     },
     {
       "id": 2,
       "start_s": 3.2,
       "end_s": 5.6,
-      "vo_start_s": 3.38,
-      "vo_end_s": 5.138,
+      "vo_start_s": 3.903,
+      "vo_end_s": 5.695,
       "text": "Just twenty-one miles wide."
     },
     {
       "id": 3,
       "start_s": 5.6,
       "end_s": 7.6,
-      "vo_start_s": 5.725,
-      "vo_end_s": 7.016,
+      "vo_start_s": 5.9,
+      "vo_end_s": 7.086,
       "text": "The Strait of Hormuz."
     },
     {
       "id": 4,
       "start_s": 7.6,
       "end_s": 10.8,
-      "vo_start_s": 7.84,
-      "vo_end_s": 10.322,
+      "vo_start_s": 7.87,
+      "vo_end_s": 10.214,
       "text": "The Persian Gulf's sole exit to the open sea."
     },
     {
       "id": 5,
       "start_s": 10.8,
       "end_s": 14.4,
-      "vo_start_s": 10.88,
-      "vo_end_s": 14.279,
-      "text": "Saudi Arabia, Iraq, Kuwait, Qatar, and Iran all ship crude here."
+      "vo_start_s": 10.93,
+      "vo_end_s": 13.735,
+      "text": "Six Gulf producers ship their crude oil right through here."
     },
     {
       "id": 6,
       "start_s": 14.4,
       "end_s": 17.2,
-      "vo_start_s": 14.48,
-      "vo_end_s": 17.117,
-      "text": "Iran sits north. Oman's Musandam Peninsula pinches south."
+      "vo_start_s": 14.174,
+      "vo_end_s": 17.006,
+      "text": "Iran holds the north. Oman pinches the south."
     },
     {
       "id": 7,
       "start_s": 17.2,
       "end_s": 20.8,
-      "vo_start_s": 17.439,
-      "vo_end_s": 20.462,
-      "text": "At its narrowest pinch, barely 21 miles separate them."
+      "vo_start_s": 17.232,
+      "vo_end_s": 20.524,
+      "text": "At its narrowest point, barely 21 miles divide them."
     },
     {
       "id": 8,
       "start_s": 20.8,
       "end_s": 24.8,
-      "vo_start_s": 20.944,
-      "vo_end_s": 24.627,
-      "text": "Supertankers squeeze through twin shipping lanes\u2014each two miles wide."
+      "vo_start_s": 20.669,
+      "vo_end_s": 24.145,
+      "text": "Supertankers squeeze through twin lanes, two miles wide."
     },
     {
       "id": 9,
       "start_s": 24.8,
       "end_s": 27.6,
-      "vo_start_s": 24.88,
-      "vo_end_s": 27.461,
-      "text": "In 1988, mines turned these lanes into a war zone."
+      "vo_start_s": 24.286,
+      "vo_end_s": 26.958,
+      "text": "In 1988, mines made it a war zone."
     },
     {
       "id": 10,
@@ -101,31 +101,31 @@
       "id": 11,
       "start_s": 28.6,
       "end_s": 31.0,
-      "vo_start_s": 28.56,
-      "vo_end_s": 30.0,
+      "vo_start_s": 27.08,
+      "vo_end_s": 30.18,
       "text": "Block those four miles, and global energy... FREEZES."
     },
     {
       "id": 12,
       "start_s": 31.0,
       "end_s": 34.4,
-      "vo_start_s": 31.2,
-      "vo_end_s": 33.764,
+      "vo_start_s": 31.19,
+      "vo_end_s": 33.614,
       "text": "Twenty million barrels cross Hormuz every day."
     },
     {
       "id": 13,
       "start_s": 34.4,
       "end_s": 37.6,
-      "vo_start_s": 34.56,
-      "vo_end_s": 37.112,
+      "vo_start_s": 34.55,
+      "vo_end_s": 36.739,
       "text": "One in every five barrels burned on Earth."
     },
     {
       "id": 14,
       "start_s": 37.6,
       "end_s": 41.0,
-      "vo_start_s": 37.74,
+      "vo_start_s": 37.734,
       "vo_end_s": 40.783,
       "text": "Plus one-fifth of global liquefied natural gas."
     },
@@ -133,41 +133,41 @@
       "id": 15,
       "start_s": 41.0,
       "end_s": 44.2,
-      "vo_start_s": 41.185,
-      "vo_end_s": 43.884,
+      "vo_start_s": 41.17,
+      "vo_end_s": 43.825,
       "text": "Over eighty percent sails straight to Asian economies."
     },
     {
       "id": 16,
       "start_s": 44.2,
       "end_s": 47.8,
-      "vo_start_s": 44.44,
-      "vo_end_s": 47.285,
+      "vo_start_s": 44.41,
+      "vo_end_s": 46.98,
       "text": "Land pipelines try to bypass it\u2014barely."
     },
     {
       "id": 17,
       "start_s": 47.8,
       "end_s": 51.6,
-      "vo_start_s": 47.94,
-      "vo_end_s": 51.378,
+      "vo_start_s": 47.947,
+      "vo_end_s": 51.333,
       "text": "Spare capacity reroutes roughly three million barrels daily."
     },
     {
       "id": 18,
       "start_s": 51.6,
       "end_s": 54.8,
-      "vo_start_s": 51.8,
-      "vo_end_s": 54.1,
+      "vo_start_s": 51.77,
+      "vo_end_s": 54.045,
       "text": "Qatar's gas has zero bypass at all."
     },
     {
       "id": 19,
       "start_s": 54.8,
       "end_s": 57.8,
-      "vo_start_s": 54.9,
-      "vo_end_s": 57.679,
-      "text": "Twenty-one miles of water\u2014holding global trade hostage."
+      "vo_start_s": 54.421,
+      "vo_end_s": 57.775,
+      "text": "Twenty-one miles of water, holding global trade hostage."
     },
     {
       "id": 20,
@@ -180,861 +180,819 @@
   ],
   "words": [
     {
-      "word": "Whenever",
-      "start_s": 0.141,
-      "end_s": 0.427,
+      "word": "When",
+      "start_s": 0.12,
+      "end_s": 0.274,
       "beat": 1
     },
     {
-      "word": "Middle",
-      "start_s": 0.399,
-      "end_s": 0.59,
-      "beat": 1
-    },
-    {
-      "word": "East",
-      "start_s": 0.598,
-      "end_s": 0.815,
+      "word": "Gulf",
+      "start_s": 0.285,
+      "end_s": 0.615,
       "beat": 1
     },
     {
       "word": "tensions",
-      "start_s": 0.824,
-      "end_s": 1.161,
+      "start_s": 0.615,
+      "end_s": 1.058,
       "beat": 1
     },
     {
-      "word": "flare,",
-      "start_s": 1.17,
-      "end_s": 1.43,
+      "word": "rise,",
+      "start_s": 1.07,
+      "end_s": 1.501,
       "beat": 1
     },
     {
       "word": "markets",
-      "start_s": 1.504,
-      "end_s": 1.79,
+      "start_s": 1.842,
+      "end_s": 2.376,
       "beat": 1
     },
     {
-      "word": "panic",
-      "start_s": 1.798,
-      "end_s": 2.136,
-      "beat": 1
-    },
-    {
-      "word": "over",
-      "start_s": 2.197,
-      "end_s": 2.396,
+      "word": "watch",
+      "start_s": 2.604,
+      "end_s": 3.001,
       "beat": 1
     },
     {
       "word": "one",
-      "start_s": 2.404,
-      "end_s": 2.612,
+      "start_s": 3.013,
+      "end_s": 3.285,
       "beat": 1
     },
     {
-      "word": "waterway.",
-      "start_s": 2.621,
-      "end_s": 3.028,
+      "word": "strait.",
+      "start_s": 3.297,
+      "end_s": 3.74,
       "beat": 1
     },
     {
       "word": "Just",
-      "start_s": 3.38,
-      "end_s": 3.731,
+      "start_s": 3.903,
+      "end_s": 4.317,
       "beat": 2
     },
     {
       "word": "twenty-one",
-      "start_s": 3.744,
-      "end_s": 4.194,
+      "start_s": 4.464,
+      "end_s": 4.874,
       "beat": 2
     },
     {
       "word": "miles",
-      "start_s": 4.206,
-      "end_s": 4.606,
+      "start_s": 4.885,
+      "end_s": 5.226,
       "beat": 2
     },
     {
       "word": "wide.",
-      "start_s": 4.619,
-      "end_s": 5.106,
+      "start_s": 5.237,
+      "end_s": 5.669,
       "beat": 2
     },
     {
       "word": "The",
-      "start_s": 5.725,
-      "end_s": 5.765,
+      "start_s": 5.9,
+      "end_s": 5.941,
       "beat": 3
     },
     {
       "word": "Strait",
-      "start_s": 5.761,
-      "end_s": 6.211,
+      "start_s": 5.952,
+      "end_s": 6.338,
       "beat": 3
     },
     {
       "word": "of",
-      "start_s": 6.224,
-      "end_s": 6.311,
+      "start_s": 6.35,
+      "end_s": 6.429,
       "beat": 3
     },
     {
       "word": "Hormuz.",
-      "start_s": 6.311,
-      "end_s": 6.949,
+      "start_s": 6.441,
+      "end_s": 7.02,
       "beat": 3
     },
     {
       "word": "The",
-      "start_s": 7.84,
-      "end_s": 7.88,
+      "start_s": 7.87,
+      "end_s": 7.91,
       "beat": 4
     },
     {
       "word": "Persian",
-      "start_s": 7.872,
-      "end_s": 8.268,
+      "start_s": 7.911,
+      "end_s": 8.275,
       "beat": 4
     },
     {
       "word": "Gulf's",
-      "start_s": 8.28,
-      "end_s": 8.629,
+      "start_s": 8.286,
+      "end_s": 8.604,
       "beat": 4
     },
     {
       "word": "sole",
-      "start_s": 8.677,
-      "end_s": 9.062,
+      "start_s": 8.615,
+      "end_s": 8.99,
       "beat": 4
     },
     {
       "word": "exit",
-      "start_s": 9.074,
-      "end_s": 9.398,
+      "start_s": 9.002,
+      "end_s": 9.297,
       "beat": 4
     },
     {
       "word": "to",
-      "start_s": 9.41,
-      "end_s": 9.494,
+      "start_s": 9.309,
+      "end_s": 9.388,
       "beat": 4
     },
     {
       "word": "the",
-      "start_s": 9.506,
-      "end_s": 9.626,
+      "start_s": 9.4,
+      "end_s": 9.513,
       "beat": 4
     },
     {
       "word": "open",
-      "start_s": 9.626,
-      "end_s": 9.915,
+      "start_s": 9.525,
+      "end_s": 9.797,
       "beat": 4
     },
     {
       "word": "sea.",
-      "start_s": 9.915,
-      "end_s": 10.287,
+      "start_s": 9.809,
+      "end_s": 10.161,
       "beat": 4
     },
     {
-      "word": "Saudi",
-      "start_s": 10.88,
-      "end_s": 11.154,
+      "word": "Six",
+      "start_s": 10.93,
+      "end_s": 11.18,
       "beat": 5
     },
     {
-      "word": "Arabia,",
-      "start_s": 11.131,
-      "end_s": 11.51,
+      "word": "Gulf",
+      "start_s": 11.18,
+      "end_s": 11.418,
       "beat": 5
     },
     {
-      "word": "Iraq,",
-      "start_s": 11.59,
-      "end_s": 11.94,
-      "beat": 5
-    },
-    {
-      "word": "Kuwait,",
-      "start_s": 12.02,
-      "end_s": 12.389,
-      "beat": 5
-    },
-    {
-      "word": "Qatar,",
-      "start_s": 12.469,
-      "end_s": 12.866,
-      "beat": 5
-    },
-    {
-      "word": "and",
-      "start_s": 12.895,
-      "end_s": 13.018,
-      "beat": 5
-    },
-    {
-      "word": "Iran",
-      "start_s": 13.084,
-      "end_s": 13.368,
-      "beat": 5
-    },
-    {
-      "word": "all",
-      "start_s": 13.377,
-      "end_s": 13.529,
+      "word": "producers",
+      "start_s": 11.43,
+      "end_s": 11.873,
       "beat": 5
     },
     {
       "word": "ship",
-      "start_s": 13.538,
-      "end_s": 13.765,
+      "start_s": 11.884,
+      "end_s": 12.146,
+      "beat": 5
+    },
+    {
+      "word": "their",
+      "start_s": 12.146,
+      "end_s": 12.293,
       "beat": 5
     },
     {
       "word": "crude",
-      "start_s": 13.775,
-      "end_s": 13.974,
+      "start_s": 12.305,
+      "end_s": 12.646,
+      "beat": 5
+    },
+    {
+      "word": "oil",
+      "start_s": 12.657,
+      "end_s": 12.975,
+      "beat": 5
+    },
+    {
+      "word": "right",
+      "start_s": 12.987,
+      "end_s": 13.168,
+      "beat": 5
+    },
+    {
+      "word": "through",
+      "start_s": 13.18,
+      "end_s": 13.327,
       "beat": 5
     },
     {
       "word": "here.",
-      "start_s": 13.974,
-      "end_s": 14.258,
+      "start_s": 13.339,
+      "end_s": 13.691,
       "beat": 5
     },
     {
       "word": "Iran",
-      "start_s": 14.48,
-      "end_s": 14.773,
+      "start_s": 14.174,
+      "end_s": 14.456,
       "beat": 6
     },
     {
-      "word": "sits",
-      "start_s": 14.746,
-      "end_s": 14.906,
+      "word": "holds",
+      "start_s": 14.467,
+      "end_s": 14.785,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start_s": 14.797,
+      "end_s": 14.853,
       "beat": 6
     },
     {
       "word": "north.",
-      "start_s": 14.906,
-      "end_s": 15.261,
+      "start_s": 14.865,
+      "end_s": 15.331,
       "beat": 6
     },
     {
-      "word": "Oman's",
-      "start_s": 15.336,
-      "end_s": 15.665,
-      "beat": 6
-    },
-    {
-      "word": "Musandam",
-      "start_s": 15.674,
-      "end_s": 16.091,
-      "beat": 6
-    },
-    {
-      "word": "Peninsula",
-      "start_s": 16.1,
-      "end_s": 16.473,
+      "word": "Oman",
+      "start_s": 15.683,
+      "end_s": 16.047,
       "beat": 6
     },
     {
       "word": "pinches",
-      "start_s": 16.482,
-      "end_s": 16.749,
+      "start_s": 16.058,
+      "end_s": 16.422,
+      "beat": 6
+    },
+    {
+      "word": "the",
+      "start_s": 16.433,
+      "end_s": 16.512,
       "beat": 6
     },
     {
       "word": "south.",
-      "start_s": 16.758,
-      "end_s": 17.06,
+      "start_s": 16.512,
+      "end_s": 16.956,
       "beat": 6
     },
     {
       "word": "At",
-      "start_s": 17.439,
-      "end_s": 17.536,
+      "start_s": 17.232,
+      "end_s": 17.282,
       "beat": 7
     },
     {
       "word": "its",
-      "start_s": 17.51,
-      "end_s": 17.628,
+      "start_s": 17.293,
+      "end_s": 17.441,
       "beat": 7
     },
     {
       "word": "narrowest",
-      "start_s": 17.639,
-      "end_s": 18.146,
+      "start_s": 17.452,
+      "end_s": 17.964,
       "beat": 7
     },
     {
-      "word": "pinch,",
-      "start_s": 18.146,
-      "end_s": 18.49,
+      "word": "point,",
+      "start_s": 17.964,
+      "end_s": 18.327,
       "beat": 7
     },
     {
       "word": "barely",
-      "start_s": 18.575,
-      "end_s": 18.909,
+      "start_s": 18.748,
+      "end_s": 19.089,
       "beat": 7
     },
     {
       "word": "21",
-      "start_s": 18.92,
-      "end_s": 19.739,
+      "start_s": 19.1,
+      "end_s": 19.895,
       "beat": 7
     },
     {
       "word": "miles",
-      "start_s": 19.75,
-      "end_s": 20.149,
+      "start_s": 19.907,
+      "end_s": 20.225,
       "beat": 7
     },
     {
-      "word": "separate",
-      "start_s": 20.159,
-      "end_s": 20.418,
+      "word": "divide",
+      "start_s": 20.225,
+      "end_s": 20.475,
       "beat": 7
     },
     {
       "word": "them.",
-      "start_s": 20.418,
-      "end_s": 20.462,
+      "start_s": 20.475,
+      "end_s": 20.524,
       "beat": 7
     },
     {
       "word": "Supertankers",
-      "start_s": 20.944,
-      "end_s": 21.579,
+      "start_s": 20.669,
+      "end_s": 21.349,
       "beat": 8
     },
     {
       "word": "squeeze",
-      "start_s": 21.562,
-      "end_s": 21.978,
+      "start_s": 21.349,
+      "end_s": 21.815,
       "beat": 8
     },
     {
       "word": "through",
-      "start_s": 21.978,
-      "end_s": 22.166,
+      "start_s": 21.826,
+      "end_s": 22.031,
       "beat": 8
     },
     {
       "word": "twin",
-      "start_s": 22.176,
-      "end_s": 22.489,
+      "start_s": 22.042,
+      "end_s": 22.383,
       "beat": 8
     },
     {
-      "word": "shipping",
-      "start_s": 22.499,
-      "end_s": 22.832,
-      "beat": 8
-    },
-    {
-      "word": "lanes\u2014",
-      "start_s": 22.843,
-      "end_s": 23.26,
-      "beat": 8
-    },
-    {
-      "word": "each",
-      "start_s": 23.345,
-      "end_s": 23.574,
+      "word": "lanes,",
+      "start_s": 22.395,
+      "end_s": 22.861,
       "beat": 8
     },
     {
       "word": "two",
-      "start_s": 23.584,
-      "end_s": 23.824,
+      "start_s": 23.088,
+      "end_s": 23.292,
       "beat": 8
     },
     {
       "word": "miles",
-      "start_s": 23.834,
-      "end_s": 24.157,
+      "start_s": 23.304,
+      "end_s": 23.656,
       "beat": 8
     },
     {
       "word": "wide.",
-      "start_s": 24.167,
-      "end_s": 24.584,
+      "start_s": 23.667,
+      "end_s": 24.11,
       "beat": 8
     },
     {
       "word": "In",
-      "start_s": 24.88,
-      "end_s": 25.646,
+      "start_s": 24.286,
+      "end_s": 25.246,
       "beat": 9
     },
     {
       "word": "1988,",
-      "start_s": 25.694,
-      "end_s": 25.979,
+      "start_s": 25.655,
+      "end_s": 25.985,
       "beat": 9
     },
     {
       "word": "mines",
-      "start_s": 25.979,
-      "end_s": 26.166,
+      "start_s": 25.985,
+      "end_s": 26.178,
       "beat": 9
     },
     {
-      "word": "turned",
-      "start_s": 26.166,
-      "end_s": 26.318,
+      "word": "made",
+      "start_s": 26.178,
+      "end_s": 26.246,
       "beat": 9
     },
     {
-      "word": "these",
-      "start_s": 26.327,
-      "end_s": 26.647,
-      "beat": 9
-    },
-    {
-      "word": "lanes",
-      "start_s": 26.656,
-      "end_s": 26.861,
-      "beat": 9
-    },
-    {
-      "word": "into",
-      "start_s": 26.87,
-      "end_s": 26.932,
+      "word": "it",
+      "start_s": 26.258,
+      "end_s": 26.303,
       "beat": 9
     },
     {
       "word": "a",
-      "start_s": 26.941,
-      "end_s": 27.11,
+      "start_s": 26.314,
+      "end_s": 26.519,
       "beat": 9
     },
     {
       "word": "war",
-      "start_s": 27.119,
-      "end_s": 27.404,
+      "start_s": 26.53,
+      "end_s": 26.894,
       "beat": 9
     },
     {
       "word": "zone.",
-      "start_s": 27.404,
-      "end_s": 27.461,
+      "start_s": 26.894,
+      "end_s": 26.958,
       "beat": 9
     },
     {
       "word": "Block",
-      "start_s": 28.56,
-      "end_s": 28.65,
+      "start_s": 27.08,
+      "end_s": 27.349,
       "beat": 11
     },
     {
       "word": "those",
-      "start_s": 28.65,
-      "end_s": 28.743,
+      "start_s": 27.349,
+      "end_s": 27.622,
       "beat": 11
     },
     {
       "word": "four",
-      "start_s": 28.747,
-      "end_s": 28.815,
+      "start_s": 27.633,
+      "end_s": 27.849,
       "beat": 11
     },
     {
       "word": "miles,",
-      "start_s": 28.82,
-      "end_s": 29.044,
+      "start_s": 27.86,
+      "end_s": 28.372,
       "beat": 11
     },
     {
       "word": "and",
-      "start_s": 29.049,
-      "end_s": 29.131,
+      "start_s": 28.383,
+      "end_s": 28.542,
       "beat": 11
     },
     {
       "word": "global",
-      "start_s": 29.136,
-      "end_s": 29.296,
+      "start_s": 28.554,
+      "end_s": 28.951,
       "beat": 11
     },
     {
       "word": "energy",
-      "start_s": 29.301,
-      "end_s": 29.476,
+      "start_s": 28.963,
+      "end_s": 29.383,
       "beat": 11
     },
     {
       "word": "FREEZES.",
       "start_s": 29.545,
-      "end_s": 30.0,
+      "end_s": 30.18,
       "beat": 11
     },
     {
       "word": "Twenty",
-      "start_s": 31.2,
-      "end_s": 31.457,
+      "start_s": 31.19,
+      "end_s": 31.417,
       "beat": 12
     },
     {
       "word": "million",
-      "start_s": 31.469,
-      "end_s": 31.83,
+      "start_s": 31.417,
+      "end_s": 31.758,
       "beat": 12
     },
     {
       "word": "barrels",
-      "start_s": 31.83,
-      "end_s": 32.275,
+      "start_s": 31.758,
+      "end_s": 32.156,
       "beat": 12
     },
     {
       "word": "cross",
-      "start_s": 32.287,
-      "end_s": 32.599,
+      "start_s": 32.167,
+      "end_s": 32.463,
       "beat": 12
     },
     {
       "word": "Hormuz",
-      "start_s": 32.611,
-      "end_s": 33.032,
+      "start_s": 32.474,
+      "end_s": 32.917,
       "beat": 12
     },
     {
       "word": "every",
-      "start_s": 33.092,
-      "end_s": 33.332,
+      "start_s": 32.963,
+      "end_s": 33.19,
       "beat": 12
     },
     {
       "word": "day.",
-      "start_s": 33.344,
-      "end_s": 33.693,
+      "start_s": 33.202,
+      "end_s": 33.554,
       "beat": 12
     },
     {
       "word": "One",
-      "start_s": 34.56,
-      "end_s": 34.8,
+      "start_s": 34.55,
+      "end_s": 34.73,
       "beat": 13
     },
     {
       "word": "in",
-      "start_s": 34.812,
-      "end_s": 34.984,
+      "start_s": 34.741,
+      "end_s": 34.889,
       "beat": 13
     },
     {
       "word": "every",
-      "start_s": 35.131,
-      "end_s": 35.376,
+      "start_s": 35.003,
+      "end_s": 35.219,
       "beat": 13
     },
     {
       "word": "five",
-      "start_s": 35.376,
-      "end_s": 35.694,
+      "start_s": 35.23,
+      "end_s": 35.537,
       "beat": 13
     },
     {
       "word": "barrels",
-      "start_s": 35.694,
-      "end_s": 36.123,
+      "start_s": 35.548,
+      "end_s": 35.935,
       "beat": 13
     },
     {
       "word": "burned",
-      "start_s": 36.234,
-      "end_s": 36.528,
+      "start_s": 35.946,
+      "end_s": 36.207,
       "beat": 13
     },
     {
       "word": "on",
-      "start_s": 36.54,
-      "end_s": 36.662,
+      "start_s": 36.207,
+      "end_s": 36.332,
       "beat": 13
     },
     {
       "word": "Earth.",
-      "start_s": 36.662,
-      "end_s": 37.055,
+      "start_s": 36.344,
+      "end_s": 36.685,
       "beat": 13
     },
     {
       "word": "Plus",
-      "start_s": 37.74,
-      "end_s": 38.023,
+      "start_s": 37.734,
+      "end_s": 37.994,
       "beat": 14
     },
     {
       "word": "one-fifth",
-      "start_s": 38.034,
-      "end_s": 38.697,
+      "start_s": 38.005,
+      "end_s": 38.687,
       "beat": 14
     },
     {
       "word": "of",
-      "start_s": 38.708,
-      "end_s": 38.859,
+      "start_s": 38.744,
+      "end_s": 38.903,
       "beat": 14
     },
     {
       "word": "global",
-      "start_s": 38.871,
-      "end_s": 39.336,
+      "start_s": 38.914,
+      "end_s": 39.369,
       "beat": 14
     },
     {
       "word": "liquefied",
-      "start_s": 39.348,
-      "end_s": 39.917,
+      "start_s": 39.38,
+      "end_s": 39.937,
       "beat": 14
     },
     {
       "word": "natural",
-      "start_s": 39.929,
-      "end_s": 40.277,
+      "start_s": 39.948,
+      "end_s": 40.289,
       "beat": 14
     },
     {
       "word": "gas.",
-      "start_s": 40.277,
-      "end_s": 40.731,
+      "start_s": 40.289,
+      "end_s": 40.744,
       "beat": 14
     },
     {
       "word": "Over",
-      "start_s": 41.185,
-      "end_s": 41.401,
+      "start_s": 41.17,
+      "end_s": 41.39,
       "beat": 15
     },
     {
       "word": "eighty",
-      "start_s": 41.495,
-      "end_s": 41.696,
+      "start_s": 41.481,
+      "end_s": 41.685,
       "beat": 15
     },
     {
       "word": "percent",
-      "start_s": 41.708,
-      "end_s": 42.12,
+      "start_s": 41.697,
+      "end_s": 42.083,
       "beat": 15
     },
     {
       "word": "sails",
-      "start_s": 42.132,
-      "end_s": 42.439,
+      "start_s": 42.094,
+      "end_s": 42.401,
       "beat": 15
     },
     {
       "word": "straight",
-      "start_s": 42.451,
-      "end_s": 42.769,
+      "start_s": 42.413,
+      "end_s": 42.72,
       "beat": 15
     },
     {
       "word": "to",
-      "start_s": 42.781,
-      "end_s": 42.899,
+      "start_s": 42.731,
+      "end_s": 42.856,
       "beat": 15
     },
     {
       "word": "Asian",
-      "start_s": 42.911,
-      "end_s": 43.194,
+      "start_s": 42.867,
+      "end_s": 43.151,
       "beat": 15
     },
     {
       "word": "economies.",
-      "start_s": 43.205,
-      "end_s": 43.854,
+      "start_s": 43.151,
+      "end_s": 43.788,
       "beat": 15
     },
     {
       "word": "Land",
-      "start_s": 44.44,
-      "end_s": 44.829,
+      "start_s": 44.41,
+      "end_s": 44.707,
       "beat": 16
     },
     {
       "word": "pipelines",
-      "start_s": 44.842,
-      "end_s": 45.454,
+      "start_s": 44.718,
+      "end_s": 45.298,
       "beat": 16
     },
     {
       "word": "try",
-      "start_s": 45.467,
-      "end_s": 45.626,
+      "start_s": 45.298,
+      "end_s": 45.434,
       "beat": 16
     },
     {
       "word": "to",
-      "start_s": 45.638,
-      "end_s": 45.724,
+      "start_s": 45.446,
+      "end_s": 45.525,
       "beat": 16
     },
     {
       "word": "bypass",
-      "start_s": 45.736,
-      "end_s": 46.312,
+      "start_s": 45.537,
+      "end_s": 46.025,
       "beat": 16
     },
     {
       "word": "it\u2014",
-      "start_s": 46.324,
-      "end_s": 46.508,
+      "start_s": 46.037,
+      "end_s": 46.196,
       "beat": 16
     },
     {
       "word": "barely.",
-      "start_s": 46.68,
-      "end_s": 47.231,
+      "start_s": 46.434,
+      "end_s": 46.923,
       "beat": 16
     },
     {
       "word": "Spare",
-      "start_s": 47.94,
-      "end_s": 48.227,
+      "start_s": 47.947,
+      "end_s": 48.216,
       "beat": 17
     },
     {
       "word": "capacity",
-      "start_s": 48.238,
-      "end_s": 48.808,
+      "start_s": 48.216,
+      "end_s": 48.773,
       "beat": 17
     },
     {
       "word": "reroutes",
-      "start_s": 48.907,
-      "end_s": 49.312,
+      "start_s": 48.841,
+      "end_s": 49.238,
       "beat": 17
     },
     {
       "word": "roughly",
-      "start_s": 49.323,
-      "end_s": 49.784,
+      "start_s": 49.25,
+      "end_s": 49.716,
       "beat": 17
     },
     {
       "word": "three",
-      "start_s": 49.795,
-      "end_s": 50.157,
+      "start_s": 49.727,
+      "end_s": 50.079,
       "beat": 17
     },
     {
       "word": "million",
-      "start_s": 50.168,
-      "end_s": 50.552,
+      "start_s": 50.079,
+      "end_s": 50.454,
       "beat": 17
     },
     {
       "word": "barrels",
-      "start_s": 50.552,
-      "end_s": 50.881,
+      "start_s": 50.466,
+      "end_s": 50.818,
       "beat": 17
     },
     {
       "word": "daily.",
-      "start_s": 50.892,
-      "end_s": 51.319,
+      "start_s": 50.829,
+      "end_s": 51.273,
       "beat": 17
     },
     {
       "word": "Qatar's",
-      "start_s": 51.8,
-      "end_s": 52.206,
+      "start_s": 51.77,
+      "end_s": 52.164,
       "beat": 18
     },
     {
       "word": "gas",
-      "start_s": 52.218,
-      "end_s": 52.549,
+      "start_s": 52.175,
+      "end_s": 52.55,
       "beat": 18
     },
     {
       "word": "has",
-      "start_s": 52.561,
-      "end_s": 52.757,
+      "start_s": 52.562,
+      "end_s": 52.8,
       "beat": 18
     },
     {
       "word": "zero",
-      "start_s": 52.77,
-      "end_s": 53.162,
+      "start_s": 52.812,
+      "end_s": 53.141,
       "beat": 18
     },
     {
       "word": "bypass",
-      "start_s": 53.174,
-      "end_s": 53.652,
+      "start_s": 53.152,
+      "end_s": 53.607,
       "beat": 18
     },
     {
       "word": "at",
-      "start_s": 53.664,
-      "end_s": 53.738,
+      "start_s": 53.618,
+      "end_s": 53.687,
       "beat": 18
     },
     {
       "word": "all.",
-      "start_s": 53.75,
-      "end_s": 54.081,
+      "start_s": 53.698,
+      "end_s": 54.027,
       "beat": 18
     },
     {
       "word": "Twenty-one",
-      "start_s": 54.9,
-      "end_s": 55.282,
+      "start_s": 54.421,
+      "end_s": 54.805,
       "beat": 19
     },
     {
       "word": "miles",
-      "start_s": 55.255,
-      "end_s": 55.544,
+      "start_s": 54.817,
+      "end_s": 55.123,
       "beat": 19
     },
     {
       "word": "of",
-      "start_s": 55.554,
-      "end_s": 55.616,
+      "start_s": 55.135,
+      "end_s": 55.203,
       "beat": 19
     },
     {
-      "word": "water\u2014",
-      "start_s": 55.627,
-      "end_s": 55.926,
+      "word": "water,",
+      "start_s": 55.214,
+      "end_s": 55.578,
       "beat": 19
     },
     {
       "word": "holding",
-      "start_s": 56.011,
-      "end_s": 56.29,
+      "start_s": 55.942,
+      "end_s": 56.237,
       "beat": 19
     },
     {
       "word": "global",
-      "start_s": 56.29,
-      "end_s": 56.765,
+      "start_s": 56.248,
+      "end_s": 56.76,
       "beat": 19
     },
     {
       "word": "trade",
-      "start_s": 56.765,
-      "end_s": 57.075,
+      "start_s": 56.771,
+      "end_s": 57.123,
       "beat": 19
     },
     {
       "word": "hostage.",
-      "start_s": 57.085,
-      "end_s": 57.654,
+      "start_s": 57.135,
+      "end_s": 57.737,
       "beat": 19
     }
   ]

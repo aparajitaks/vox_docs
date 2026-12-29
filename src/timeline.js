@@ -9,14 +9,14 @@ import { registerSpatialJoins } from "./joins.js";
 const CLIMAX_TIMING = {
   word: "FREEZES.",
   start_s: 29.545,
-  end_s: 30.000,
+  end_s: 30.180,
   impact_s: 29.545,
   silence_cut_s: 29.465,
-  silence_start_s: 30.000,
+  silence_start_s: 30.180,
   silence_end_s: 31.000,
-  silence_duration_s: 1.000,
+  silence_duration_s: 0.820,
   frame_impact: 739,
-  frame_silence_start: 750,
+  frame_silence_start: 754,
   frame_silence_end: 775,
 };
 
