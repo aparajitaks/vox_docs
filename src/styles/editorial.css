@@ -1,0 +1,894 @@
+/* Vox Editorial Documentary Stylesheet
+ * Locked strictly to ./STYLE_BIBLE.md palette tokens and print-editorial typography.
+ * Deterministic HyperFrames rule: ZERO CSS motion rules, ZERO timers.
+ */
+
+:root {
+  /* Grounds & Paper Stocks */
+  --vox-paper: #EFECE4;
+  --vox-paper-warm: #FDF6DD;
+  --vox-paper-cream: #FCF5DB;
+  --vox-manila: #E4D4AC;
+  --vox-parchment: #DDC994;
+  --vox-newsprint: #E6E6E6;
+  --vox-walnut: #8B5029;
+  --vox-walnut-shadow: #2C2723;
+
+  /* Ink & Dark Grounds */
+  --vox-charcoal-deep: #141414;
+  --vox-pill-dark: #1C1C1C;
+  --vox-slate-dark: #2F2F2F;
+  --vox-ink: #29231B;
+  --vox-hairline: #2D291C;
+  --vox-body-ink: #383838;
+  --vox-offwhite-ink: #D9D9D9;
+  --vox-gray-muted: #565656;
+
+  /* Editorial Highlights & Accents */
+  --vox-yellow: #E5DA00;
+  --vox-yellow-bright: #FDF001;
+  --vox-yellow-dash: #F5F222;
+  --vox-coral: #E17056;
+  --vox-crimson: #CC1A08;
+  --vox-alert-red: #DE1F10;
+  --vox-amber: #E99E22;
+  --vox-bar-orange: #E48814;
+  --vox-ochre: #C28242;
+  --vox-teal: #11A0D1;
+  --vox-cyan-light: #68C8DF;
+
+  /* Cartographic Palette */
+  --vox-water: #77A7D3;
+  --vox-coast: #7E7D60;
+  --vox-white-stroke: #FCFCFA;
+
+  /* Typography */
+  --font-serif: Georgia, 'Times New Roman', serif;
+  --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background-color: var(--vox-paper);
+  color: var(--vox-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+
+#root {
+  width: 1920px;
+  height: 1080px;
+  background-color: #EFECE4;
+  opacity: 1;
+  overflow: hidden;
+  position: relative;
+}
+
+#world-sheet {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 5760px;
+  height: 3240px;
+  background-color: #EFECE4;
+  transform-origin: 0 0;
+  will-change: transform;
+}
+
+/* Shared 1920x1080 Zone Sections */
+#zone-a-press,
+#zone-b-maps,
+#zone-c-dossier,
+#zone-d-dots,
+#zone-d2-asia,
+#zone-e-bypass,
+#zone-f-thesis {
+  position: absolute;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background-color: #EFECE4;
+}
+
+#zone-a-press { left: 0; top: 0; }
+#zone-b-maps { left: 1920px; top: 0; }
+#zone-c-dossier { left: 3840px; top: 0; }
+#zone-d-dots { left: 3840px; top: 1080px; }
+#zone-d2-asia { left: 1920px; top: 1080px; }
+#zone-e-bypass { left: 0; top: 1080px; }
+#zone-f-thesis { left: 0; top: 2160px; }
+
+/* Paper Grain & Subtle Vox Watermark */
+#paper-grain,
+.paper-grain-overlay {
+  position: absolute;
+  inset: 0;
+  width: 1920px;
+  height: 1080px;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  opacity: 0.32;
+  z-index: 900;
+  object-fit: cover;
+}
+
+.vox-bug,
+#vox-bug {
+  position: absolute;
+  top: 32px;
+  right: 44px;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 700;
+  font-size: 34px;
+  letter-spacing: -0.02em;
+  color: var(--vox-ink);
+  opacity: 0.32;
+  pointer-events: none;
+  z-index: 950;
+  user-select: none;
+}
+
+/* Generic Full-Bleed Zone Layer */
+.zone-layer {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+}
+
+.zone-layer svg {
+  display: block;
+  width: 1920px;
+  height: 1080px;
+}
+
+/* Static Archival Photo Grading (Never Mutated at Runtime) */
+.archival-photo {
+  display: block;
+  object-fit: cover;
+  filter: grayscale(72%) contrast(1.08) sepia(12%);
+}
+
+.broadsheet-blur-layer {
+  filter: blur(4px);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+ * ZONE A: Archival Broadsheet Press Clipping & Beat 03 Title Card
+ * ========================================================================== */
+.zone-a-layer {
+  background-color: var(--vox-paper);
+}
+
+#broadsheet-stage {
+  position: absolute;
+  inset: 0;
+  width: 1920px;
+  height: 1080px;
+  transform-origin: 50% 50%;
+}
+
+#broadsheet-card-wrap {
+  position: absolute;
+  left: 210px;
+  top: 76px;
+  width: 1500px;
+  height: 928px;
+  background-color: var(--vox-newsprint);
+  border: 1.5px solid var(--vox-hairline);
+  box-shadow: 0 12px 28px rgba(41, 35, 27, 0.14);
+}
+
+.broadsheet-masthead {
+  position: relative;
+  height: 96px;
+  margin: 0 48px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  border-bottom: 3px solid var(--vox-ink);
+}
+
+.broadsheet-masthead::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -7px;
+  height: 1px;
+  background-color: var(--vox-ink);
+}
+
+.broadsheet-kicker {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--vox-gray-muted);
+  text-transform: uppercase;
+}
+
+.broadsheet-brand {
+  font-family: var(--font-sans);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.36em;
+  color: var(--vox-ink);
+  text-transform: uppercase;
+}
+
+.broadsheet-headline-block {
+  position: relative;
+  margin: 34px 48px 0;
+  text-align: center;
+  height: 190px;
+  isolation: isolate;
+}
+
+.broadsheet-hl-line {
+  position: relative;
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 68px;
+  line-height: 1.24;
+  letter-spacing: -0.01em;
+  color: var(--vox-ink);
+  padding: 0 14px;
+}
+
+.broadsheet-hl-row {
+  display: block;
+  position: relative;
+}
+
+.hl-marker {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 6px;
+  bottom: 4px;
+  background-color: var(--vox-yellow);
+  mix-blend-mode: multiply;
+  transform-origin: left center;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.broadsheet-columns-wrap {
+  position: relative;
+  margin: 26px 48px 0;
+  height: 500px;
+}
+
+.broadsheet-columns {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 50px;
+  padding-top: 26px;
+}
+
+.broadsheet-col p {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  line-height: 1.62;
+  color: var(--vox-body-ink);
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.broadsheet-col-center {
+  display: flex;
+  flex-direction: column;
+}
+
+.broadsheet-photo-frame {
+  width: 100%;
+  height: 274px;
+  background-color: #363532;
+  border: 1.5px solid var(--vox-hairline);
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.broadsheet-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-position: center 45%;
+}
+
+.broadsheet-photo-kicker {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--vox-ink);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.broadsheet-photo-caption {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 16.5px;
+  line-height: 1.45;
+  color: var(--vox-body-ink);
+}
+
+/* Extending Column Rules Overlay (Spatial Join #1 -> Graticules) */
+#broadsheet-rules-overlay {
+  position: absolute;
+  inset: 0;
+  width: 1920px;
+  height: 1080px;
+  pointer-events: none;
+  z-index: 15;
+}
+
+.col-rule-h {
+  position: absolute;
+  left: 0;
+  width: 1920px;
+  height: 2px;
+  background-color: var(--vox-hairline);
+  transform-origin: center center;
+}
+
+.col-rule-v {
+  position: absolute;
+  top: 0;
+  width: 2px;
+  height: 1080px;
+  background-color: var(--vox-hairline);
+  transform-origin: center 660px;
+}
+
+#rule-h-top { top: 406px; }
+#rule-h-bot { top: 910px; }
+#rule-v-left { left: 726px; }
+#rule-v-right { left: 1194px; }
+
+/* Beat 03 Isolated Title Card */
+#beat03-title-card {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1080px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 25;
+  pointer-events: none;
+}
+
+.beat03-title-box {
+  background-color: var(--vox-paper);
+  padding: 36px 64px 32px;
+  border-top: 2px solid var(--vox-hairline);
+  border-bottom: 2px solid var(--vox-hairline);
+  text-align: center;
+}
+
+.beat03-title-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.beat03-yellow-sq {
+  width: 18px;
+  height: 18px;
+  background-color: var(--vox-yellow);
+  flex-shrink: 0;
+}
+
+.beat03-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 84px;
+  letter-spacing: -0.015em;
+  color: var(--vox-ink);
+  line-height: 1.1;
+}
+
+.beat03-sub {
+  margin-top: 14px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 0.26em;
+  color: var(--vox-gray-muted);
+  text-transform: uppercase;
+}
+
+/* ==========================================================================
+ * ZONE B / D2 / E MAPS
+ * ========================================================================== */
+.zone-b-map-layer,
+.zone-d2-map-layer,
+.zone-e-map-layer {
+  z-index: 5;
+  background-color: var(--vox-water);
+}
+
+.vlcc-cutout {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 44px;
+  height: 11px;
+  pointer-events: none;
+  z-index: 12;
+  transform-origin: center center;
+}
+
+.vlcc-cutout img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+#zone-b-print-frame {
+  position: absolute;
+  inset: 0;
+  width: 1920px;
+  height: 1080px;
+  border: 22px solid var(--vox-paper);
+  border-right: 26px solid var(--vox-paper);
+  box-shadow: inset 0 0 0 1.5px rgba(45, 41, 28, 0.35);
+  pointer-events: none;
+  z-index: 18;
+}
+
+/* ==========================================================================
+ * ZONE C: 1988 Tanker War Dossier, 5-Frame Strobe, & Dead-Silence Freeze
+ * ========================================================================== */
+.zone-c-layer {
+  background-color: var(--vox-walnut-shadow);
+}
+
+.dossier-substrate {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1080px;
+  object-fit: cover;
+  z-index: 1;
+}
+
+/* Left Walnut Desk Archival Index Card (Sits Cleanly Above y=540 Rule) */
+.dossier-desk-card {
+  position: absolute;
+  left: 74px;
+  top: 106px;
+  width: 520px;
+  background-color: var(--vox-paper);
+  border: 1.5px solid var(--vox-hairline);
+  padding: 16px 16px 14px;
+  box-shadow: 0 12px 26px rgba(20, 14, 10, 0.42);
+  transform: rotate(-1.6deg);
+  z-index: 4;
+}
+
+.dossier-desk-card-img-wrap {
+  width: 100%;
+  height: 274px;
+  overflow: hidden;
+  border: 1px solid rgba(45, 41, 28, 0.35);
+  background-color: #363532;
+}
+
+.dossier-desk-card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-position: center 42%;
+}
+
+.dossier-desk-card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--vox-ink);
+  text-transform: uppercase;
+}
+
+.dossier-desk-card-sub {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 15px;
+  color: var(--vox-gray-muted);
+  margin-top: 4px;
+}
+
+/* Right Manila Dossier Content (x=675..1920) */
+.dossier-content {
+  position: absolute;
+  left: 744px;
+  top: 76px;
+  width: 1096px;
+  height: 820px;
+  z-index: 5;
+}
+
+.dossier-badge {
+  display: inline-block;
+  background-color: var(--vox-crimson);
+  color: var(--vox-white-stroke);
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-size: 18px;
+  letter-spacing: 0.16em;
+  padding: 8px 18px;
+  text-transform: uppercase;
+}
+
+.dossier-headline {
+  margin-top: 16px;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 56px;
+  letter-spacing: -0.015em;
+  color: var(--vox-ink);
+  line-height: 1.1;
+}
+
+.dossier-subline {
+  margin-top: 8px;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 22px;
+  color: var(--vox-body-ink);
+}
+
+.dossier-photo-plate {
+  position: relative;
+  margin-top: 24px;
+  width: 1068px;
+  height: 586px;
+  background-color: var(--vox-paper);
+  padding: 14px;
+  border: 1.5px solid rgba(45, 41, 28, 0.35);
+  box-shadow: 0 10px 24px rgba(41, 35, 27, 0.22);
+}
+
+.dossier-hero-photo {
+  width: 100%;
+  height: 100%;
+  object-position: center 48%;
+}
+
+.dossier-source-pill {
+  position: absolute;
+  left: 28px;
+  top: 28px;
+  background-color: var(--vox-pill-dark);
+  color: var(--vox-white-stroke);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 0.04em;
+  padding: 7px 14px;
+  z-index: 8;
+}
+
+.dossier-paperclip {
+  position: absolute;
+  right: 46px;
+  top: -42px;
+  width: 58px;
+  height: auto;
+  transform: rotate(-7deg);
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* SVG Overlay for Spatial Join #3 Amber Timeline Rule */
+#dossier-timeline-svg {
+  position: absolute;
+  inset: 0;
+  width: 1920px;
+  height: 1080px;
+  pointer-events: none;
+  z-index: 12;
+}
+
+/* Beat 10: Locked 5-Frame Archival Strobe Stack */
+#strobe-layer {
+  position: absolute;
+  inset: 0;
+  width: 1920px;
+  height: 1080px;
+  background-color: var(--vox-charcoal-deep);
+  z-index: 20;
+  overflow: hidden;
+}
+
+.strobe-plate {
+  position: absolute;
+  inset: 0;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background-color: var(--vox-charcoal-deep);
+}
+
+.strobe-plate img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  filter: grayscale(86%) contrast(1.18) brightness(0.94);
+}
+
+.strobe-tight-escort {
+  transform: scale(1.78) translate3d(13%, -3%, 0);
+  transform-origin: 42% 52%;
+}
+
+.strobe-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(20, 20, 20, 0) 58%, rgba(20, 20, 20, 0.42) 100%);
+  pointer-events: none;
+}
+
+.strobe-stamp {
+  position: absolute;
+  left: 64px;
+  top: 52px;
+  z-index: 6;
+  background-color: rgba(20, 20, 20, 0.78);
+  padding: 12px 20px 12px 16px;
+  border-left: 4px solid var(--vox-yellow-bright);
+}
+
+.strobe-stamp-year-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.strobe-yellow-sq {
+  width: 10px;
+  height: 10px;
+  background-color: var(--vox-yellow-bright);
+  flex-shrink: 0;
+}
+
+.strobe-stamp-year {
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  color: var(--vox-white-stroke);
+}
+
+.strobe-stamp-caption {
+  margin-top: 5px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.16em;
+  color: var(--vox-offwhite-ink);
+  text-transform: uppercase;
+}
+
+.strobe-credit-pill {
+  position: absolute;
+  left: 64px;
+  bottom: 48px;
+  z-index: 6;
+  background-color: rgba(28, 28, 28, 0.84);
+  color: var(--vox-offwhite-ink);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  padding: 7px 14px;
+}
+
+/* Beat 11: Dead-Silence Impact Card */
+#dead-silence-card {
+  position: absolute;
+  inset: 0;
+  width: 1920px;
+  height: 1080px;
+  background-color: #EFECE4;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#impact-setup {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 48px;
+  letter-spacing: -0.005em;
+  color: var(--vox-ink);
+  margin-bottom: 34px;
+  text-align: center;
+}
+
+#impact-crimson-rule {
+  width: 980px;
+  height: 4px;
+  background-color: var(--vox-crimson);
+  transform-origin: center center;
+  margin-bottom: 34px;
+}
+
+#impact-freezes {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 156px;
+  line-height: 1;
+  letter-spacing: 0.03em;
+  color: var(--vox-ink);
+  text-align: center;
+}
+
+#join4a-crimson-drop {
+  position: absolute;
+  left: 740px;
+  top: 472px;
+  width: 3px;
+  height: 608px;
+  background-color: var(--vox-crimson);
+  transform-origin: top center;
+  pointer-events: none;
+}
+
+/* ==========================================================================
+ * ZONE D1: 10x10 Oil Data-Dot Matrix & LNG Cutout
+ * ========================================================================== */
+.zone-d1-layer {
+  background-color: var(--vox-paper);
+}
+
+#oil-barrel-img {
+  position: absolute;
+  left: 536px;
+  top: 72px;
+  width: 118px;
+  height: 170px;
+  object-fit: contain;
+  pointer-events: none;
+  z-index: 8;
+}
+
+#lng-carrier-img {
+  position: absolute;
+  left: 110px;
+  top: 804px;
+  width: 446px;
+  height: 148px;
+  object-fit: contain;
+  pointer-events: none;
+  z-index: 8;
+}
+
+/* ==========================================================================
+ * ZONE E OVERLAY: Bypass Pipeline Table & Proportion Deficit Bar
+ * ========================================================================== */
+.zone-e-table-overlay {
+  z-index: 20;
+  background-color: #EFECE4;
+  border-top: 2px solid var(--vox-hairline);
+  box-shadow: 0 -10px 28px rgba(41, 35, 27, 0.16);
+}
+
+/* ==========================================================================
+ * ZONE F: Closing Thesis Lockup & Source Ledger
+ * ========================================================================== */
+.zone-f-layer {
+  background-color: #EFECE4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#thesis-lockup {
+  text-align: center;
+  max-width: 1520px;
+  padding-bottom: 40px;
+}
+
+.thesis-kicker {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0.28em;
+  color: var(--vox-gray-muted);
+  text-transform: uppercase;
+  margin-bottom: 34px;
+}
+
+.thesis-headline {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 94px;
+  line-height: 1.24;
+  letter-spacing: -0.015em;
+  color: var(--vox-ink);
+}
+
+.thesis-hl-wrap {
+  position: relative;
+  display: inline-block;
+  padding: 0 16px;
+  isolation: isolate;
+}
+
+#thesis-hl {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 8px;
+  bottom: 4px;
+  background-color: var(--vox-yellow);
+  mix-blend-mode: multiply;
+  transform-origin: left center;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.thesis-hl-text {
+  position: relative;
+  z-index: 1;
+}
+
+.thesis-divider {
+  width: 136px;
+  height: 3px;
+  background-color: var(--vox-ink);
+  margin: 44px auto 0;
+  transform-origin: center center;
+}
+
+#thesis-ledger {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 58px;
+  text-align: center;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 17px;
+  letter-spacing: 0.04em;
+  color: var(--vox-gray-muted);
+}

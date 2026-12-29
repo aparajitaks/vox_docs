@@ -1,7 +1,9 @@
 node_modules/
 dist/
+.hyperframes/
 .DS_Store
 refs/videos/
 refs/analysis/*.mp3
 refs/analysis/heroes/
+audio/stems/
 *.log

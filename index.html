@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920, initial-scale=1.0" />
+  <title>Why One 21-Mile Strait Controls Global Oil</title>
+  <link rel="stylesheet" href="./src/styles/editorial.css" />
+</head>
+<body style="margin:0;padding:0;width:1920px;height:1080px;background-color:#EFECE4;overflow:hidden;">
+  <div
+    id="root"
+    data-composition-id="hormuz-explainer"
+    data-start="0"
+    data-duration="60"
+    data-width="1920"
+    data-height="1080"
+    data-fps="25"
+    style="width:1920px;height:1080px;background-color:#EFECE4;opacity:1;overflow:hidden;position:relative;"
+  >
+    <div
+      id="world-sheet"
+      style="position:absolute;left:0;top:0;width:5760px;height:3240px;background-color:#EFECE4;transform-origin:0 0;"
+    >
+      <section
+        id="zone-a-press"
+        class="editorial-zone"
+        style="position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;"
+      ></section>
+      <section
+        id="zone-b-maps"
+        class="editorial-zone"
+        style="position:absolute;left:1920px;top:0;width:1920px;height:1080px;overflow:hidden;"
+      ></section>
+      <section
+        id="zone-c-dossier"
+        class="editorial-zone"
+        style="position:absolute;left:3840px;top:0;width:1920px;height:1080px;overflow:hidden;"
+      ></section>
+      <section
+        id="zone-d-dots"
+        class="editorial-zone"
+        style="position:absolute;left:3840px;top:1080px;width:1920px;height:1080px;overflow:hidden;"
+      ></section>
+      <section
+        id="zone-d2-asia"
+        class="editorial-zone"
+        style="position:absolute;left:1920px;top:1080px;width:1920px;height:1080px;overflow:hidden;"
+      ></section>
+      <section
+        id="zone-e-bypass"
+        class="editorial-zone"
+        style="position:absolute;left:0;top:1080px;width:1920px;height:1080px;overflow:hidden;"
+      ></section>
+      <section
+        id="zone-f-thesis"
+        class="editorial-zone"
+        style="position:absolute;left:0;top:2160px;width:1920px;height:1080px;overflow:hidden;"
+      ></section>
+    </div>
+
+    <img
+      id="paper-grain-overlay"
+      src="./assets/nb3/archival_paper_grain_4k.png"
+      alt=""
+      aria-hidden="true"
+      style="position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover;mix-blend-mode:multiply;opacity:0.32;pointer-events:none;z-index:50;"
+    />
+
+    <div
+      id="vox-corner-bug"
+      aria-hidden="true"
+      style="position:absolute;top:28px;right:40px;font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:700;font-size:34px;line-height:1;letter-spacing:-0.02em;color:#29231B;opacity:0.32;pointer-events:none;user-select:none;z-index:60;"
+    >Vox</div>
+
+    <audio
+      id="master-audio"
+      data-start="0"
+      data-duration="60"
+      src="./audio/master_audio.mp3"
+    ></audio>
+  </div>
+
+  <script src="./node_modules/gsap/dist/gsap.min.js"></script>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

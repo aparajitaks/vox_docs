@@ -1,0 +1,15 @@
+{
+  "name": "hormuz-explainer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Why One 21-Mile Strait Controls Global Oil — 60s Vox-style HyperFrames + GSAP editorial documentary",
+  "scripts": {
+    "check": "hyperframes check",
+    "check:json": "hyperframes check --json"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "hyperframes": "latest"
+  }
+}
