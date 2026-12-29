@@ -36,7 +36,7 @@ export function registerSpatialJoins(masterTl, gsap, worldEl, timings, zoomTarge
   const j1End = j.join1_end ?? 9.60;
 
   const j2Start = j.join2_start ?? 17.20;
-  const j2End = j.join2_end ?? 19.40;
+  const j2End = j.join2_end ?? 18.88;
 
   const j3Start = j.join3_start ?? 24.80;
   const j3End = j.join3_end ?? 26.80;
@@ -81,7 +81,8 @@ export function registerSpatialJoins(masterTl, gsap, worldEl, timings, zoomTarge
     j1Start
   );
 
-  // JOIN #2 (17.20 -> 19.40s): Zone B wide -> Rostrum zoom onto Musandam/Qeshm chokepoint
+  // JOIN #2 (17.20 -> 18.88s): Zone B wide -> Continuous single-curve rostrum zoom onto Musandam/Qeshm chokepoint
+  // Arrives at exact peak settle right before "21 miles" (18.92s) with zero mid-zoom velocity hitch
   masterTl.fromTo(
     worldEl,
     { x: -1920, y: 0, scale: 1 },
@@ -90,7 +91,7 @@ export function registerSpatialJoins(masterTl, gsap, worldEl, timings, zoomTarge
       y: ty,
       scale: target.scale,
       duration: j2End - j2Start,
-      ease: "power2.inOut",
+      ease: "power3.inOut",
       immediateRender: false,
     },
     j2Start

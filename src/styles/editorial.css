@@ -387,9 +387,10 @@ body {
 
 .beat03-title-box {
   background-color: var(--vox-paper);
-  padding: 36px 64px 32px;
+  padding: 40px 72px 34px;
   border-top: 2px solid var(--vox-hairline);
   border-bottom: 2px solid var(--vox-hairline);
+  box-shadow: 0 14px 36px rgba(41, 35, 27, 0.16);
   text-align: center;
 }
 
@@ -439,11 +440,12 @@ body {
   position: absolute;
   left: 0;
   top: 0;
-  width: 44px;
-  height: 11px;
+  width: 54px;
+  height: 14px;
   pointer-events: none;
   z-index: 12;
   transform-origin: center center;
+  filter: drop-shadow(0 1px 1.5px rgba(27, 43, 58, 0.45));
 }
 
 .vlcc-cutout img {
@@ -528,7 +530,7 @@ body {
   font-style: italic;
   font-size: 15px;
   color: var(--vox-gray-muted);
-  margin-top: 4px;
+  margin-top: 10px;
 }
 
 /* Right Manila Dossier Content (x=675..1920) */
@@ -793,7 +795,7 @@ body {
 #lng-carrier-img {
   position: absolute;
   left: 110px;
-  top: 804px;
+  top: 786px;
   width: 446px;
   height: 148px;
   object-fit: contain;
@@ -805,6 +807,8 @@ body {
  * ZONE E OVERLAY: Bypass Pipeline Table & Proportion Deficit Bar
  * ========================================================================== */
 .zone-e-table-overlay {
+  left: -2px;
+  width: 1924px;
   z-index: 20;
   background-color: #EFECE4;
   border-top: 2px solid var(--vox-hairline);

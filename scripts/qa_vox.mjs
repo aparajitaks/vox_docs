@@ -1352,7 +1352,7 @@ function buildVerificationFrames(climax) {
     { beat: 4,  t: 8.60,      badge: "B04",        tag: "JOIN #1 MID", label: "JOIN #1: Rules -> Graticules",    isJoinMidpoint: true  },
     { beat: 5,  t: 13.40,     badge: "B05",        tag: null,          label: "Six Gulf Producers + Arcs",       isJoinMidpoint: false },
     { beat: 6,  t: 16.20,     badge: "B06",        tag: "JOIN #2 ->",  label: "Iran vs Musandam Pinch",          isJoinMidpoint: false },
-    { beat: 7,  t: 18.30,     badge: "B07",        tag: "JOIN #2 MID", label: "JOIN #2: 21-Mile Caliper Zoom",   isJoinMidpoint: true  },
+    { beat: 7,  t: 19.20,     badge: "B07",        tag: "21 MI LOCK",  label: "JOIN #2: 21-Mile Caliper Lock",   isJoinMidpoint: false },
     { beat: 8,  t: 23.20,     badge: "B08",        tag: "JOIN #3 ->",  label: "Twin 2-Mile IMO Lanes",           isJoinMidpoint: false },
     { beat: 9,  t: 25.80,     badge: "B09",        tag: "JOIN #3 MID", label: "JOIN #3: Lane -> 1988 Dossier",   isJoinMidpoint: true  },
     { beat: 10, t: 28.20,     badge: "B10",        tag: "STROBE 5f",   label: "5-Frame Archival Strobe (4/5)",   isJoinMidpoint: false },

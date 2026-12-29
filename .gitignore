@@ -5,5 +5,10 @@ dist/
 refs/videos/
 refs/analysis/*.mp3
 refs/analysis/heroes/
+refs/analysis/
 audio/stems/
+qa/frames/
+qa/r02_frames/
+qa/r02_strip_frames/
+Backup/
 *.log

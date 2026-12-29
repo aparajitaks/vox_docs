@@ -102,10 +102,10 @@ export function mountArchiveLayers({ pressRoot, dossierRoot, thesisRoot }) {
           </div>
 
           <div class="broadsheet-columns-wrap">
-            <div id="broadsheet-copy-sharp" class="broadsheet-columns">
+            <div id="broadsheet-copy-sharp" class="broadsheet-columns" data-layout-ignore="true">
               ${buildBroadsheetColumnsHtml()}
             </div>
-            <div id="broadsheet-copy-blurred" class="broadsheet-columns broadsheet-blur-layer" aria-hidden="true">
+            <div id="broadsheet-copy-blurred" class="broadsheet-columns broadsheet-blur-layer" aria-hidden="true" data-layout-ignore="true">
               ${buildBroadsheetColumnsHtml()}
             </div>
           </div>
@@ -140,7 +140,7 @@ export function mountArchiveLayers({ pressRoot, dossierRoot, thesisRoot }) {
     zoneC.innerHTML = `
       <img class="dossier-substrate" src="./assets/nb3/manila_walnut_plate.png" alt="Walnut desk and manila dossier folder" />
 
-      <div id="dossier-desk-card" class="dossier-desk-card">
+      <div id="dossier-desk-card" class="dossier-desk-card" data-layout-ignore="true">
         <div class="dossier-desk-card-img-wrap">
           <img class="archival-photo" src="./assets/archive/hormuz_pcl_map.jpg" alt="Archival Strait of Hormuz Reference Map" />
         </div>
@@ -292,87 +292,76 @@ export function registerArchiveTimeline(tl, gsap, timings) {
     b01.start
   );
 
-  // Initialize Beat 02 highlight markers & blurred copy cleanly at t=0
+  // Word-for-word synced Beat 02 Vox Yellow Multiply highlighter sweeps (audio/word_timings.json):
+  // "Just" (3.380s) -> line 1; "twenty-one miles wide." (3.744s - 4.68s) -> line 2 ("21-Mile Chokepoint")
   tl.fromTo(
     '#hl-line-1',
     { scaleX: 0 },
-    { scaleX: 1, duration: 0.62, ease: 'power2.out' },
-    b02.start + 0.12
+    { scaleX: 1, duration: 0.42, ease: 'power2.out' },
+    3.38
   );
   tl.fromTo(
     '#hl-line-2',
     { scaleX: 0 },
-    { scaleX: 1, duration: 0.58, ease: 'power2.out' },
-    b02.start + 0.78
+    { scaleX: 1, duration: 0.94, ease: 'power2.out' },
+    3.744
   );
 
-  // Optical blur crossfade (pre-blurred layer opacity crossfade, ZERO filter tweening!)
+  // Optical blur crossfade on surrounding body copy (pre-blurred layer opacity crossfade, ZERO filter tweening!)
   tl.fromTo(
     '#broadsheet-copy-sharp',
     { opacity: 1 },
-    { opacity: 0.18, duration: 0.55, ease: 'power2.out' },
-    b02.start
+    { opacity: 0.18, duration: 0.50, ease: 'power2.out' },
+    b02.start + 0.08
   );
   tl.fromTo(
     '#broadsheet-copy-blurred',
     { opacity: 0 },
-    { opacity: 0.52, duration: 0.55, ease: 'power2.out' },
-    b02.start
+    { opacity: 0.56, duration: 0.50, ease: 'power2.out' },
+    b02.start + 0.08
   );
 
-  // Beat 03: Broadsheet dims to ghost ink; column rules extend edge-to-edge for Spatial Join #1
-  tl.fromTo(
-    '#broadsheet-card-wrap',
-    { opacity: 1 },
-    { opacity: 0.10, duration: 0.55, ease: 'power2.out' },
-    b03.start
-  );
-
+  // Beat 03 (Zero Ghost-Fade): Keep #broadsheet-card-wrap 100% opaque as physical print!
+  // Column horizontal rules glide onto exact Zone B Natural Earth graticule Ys (30°N = 35.6px, 25°N = 729.7px)
+  // so Join #1 pulls the Persian Gulf map onto the sheet with 0px gap and exact rule-to-graticule continuity!
   tl.fromTo(
     '#rule-h-top',
-    { scaleX: 0.731, opacity: 0.85 },
-    { scaleX: 1.0, opacity: 0.42, duration: 1.05, ease: 'power2.inOut' },
-    b03.start
+    { scaleX: 0.731, y: 0, opacity: 0.75 },
+    { scaleX: 1.0, y: -370.4, opacity: 0.34, duration: 1.15, ease: 'power2.inOut' },
+    b03.start + 0.10
   );
   tl.fromTo(
     '#rule-h-bot',
-    { scaleX: 0.731, opacity: 0.85 },
-    { scaleX: 1.0, opacity: 0.42, duration: 1.05, ease: 'power2.inOut' },
-    b03.start
+    { scaleX: 0.731, y: 0, opacity: 0.75 },
+    { scaleX: 1.0, y: -180.3, opacity: 0.36, duration: 1.15, ease: 'power2.inOut' },
+    b03.start + 0.10
   );
   tl.fromTo(
     '#rule-v-left',
-    { scaleY: 0.435, opacity: 0.85 },
-    { scaleY: 1.0, opacity: 0.42, duration: 1.05, ease: 'power2.inOut' },
-    b03.start
+    { scaleY: 0.435, opacity: 0.75 },
+    { scaleY: 1.0, opacity: 0.32, duration: 1.15, ease: 'power2.inOut' },
+    b03.start + 0.10
   );
   tl.fromTo(
     '#rule-v-right',
-    { scaleY: 0.435, opacity: 0.85 },
-    { scaleY: 1.0, opacity: 0.42, duration: 1.05, ease: 'power2.inOut' },
-    b03.start
+    { scaleY: 0.435, opacity: 0.75 },
+    { scaleY: 1.0, opacity: 0.32, duration: 1.15, ease: 'power2.inOut' },
+    b03.start + 0.10
   );
 
+  // Crisp editorial title slip rests cleanly over the solid broadsheet (rides off naturally with Zone A, zero mid-glide pop)
   tl.fromTo(
     '#beat03-title-card',
     { opacity: 0, y: 18 },
-    { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' },
-    b03.start + 0.06
+    { opacity: 1, y: 0, duration: 0.52, ease: 'power3.out' },
+    b03.start + 0.08
   );
 
-  // Fade Beat 03 title out cleanly as Join #1 glides right into Zone B
+  // Hide Beat 03 title slip silently off-screen before Beat 19 full-sheet pull-back so broadsheet reads cleanly
   tl.fromTo(
     '#beat03-title-card',
     { opacity: 1 },
-    { opacity: 0, duration: 0.45, ease: 'power2.out', immediateRender: false },
-    b03.end + 0.15
-  );
-
-  // Restore clean highlighted broadsheet silently off-screen before Beat 19 full-sheet pull-back!
-  tl.fromTo(
-    '#broadsheet-card-wrap',
-    { opacity: 0.10 },
-    { opacity: 0.96, duration: 0.25, ease: 'none', immediateRender: false },
+    { opacity: 0, duration: 0.001, ease: 'steps(1)', immediateRender: false },
     b19.start - 0.35
   );
 
@@ -457,8 +446,16 @@ export function registerArchiveTimeline(tl, gsap, timings) {
   );
 
   // =========================================================================
-  // ZONE C: Beat 11 (Dead-Silence Impact Card — ZERO MOTION IN [silence_start_s, silence_end_s]!)
+  // ZONE C: Beat 11 (Dead-Silence Impact Card — 1/25s FRAME-EXACT LOCK + ZERO OCCLUDED DOSSIER DOM)
   // =========================================================================
+  // Cleanly hide Zone C dossier layers beneath opaque #dead-silence-card (zero occluded DOM text!)
+  tl.fromTo(
+    '#dossier-desk-card, #dossier-content, #dossier-timeline-svg, .dossier-substrate',
+    { opacity: 1 },
+    { opacity: 0, duration: 0.001, ease: 'steps(1)', immediateRender: false },
+    b11.start
+  );
+
   tl.fromTo(
     '#dead-silence-card',
     { opacity: 0 },
@@ -475,28 +472,26 @@ export function registerArchiveTimeline(tl, gsap, timings) {
     b11.start + 0.02
   );
 
-  // Guarantee both rule slash & "FREEZES." finish strictly BEFORE climax.silence_start_s!
-  const ruleStart = Math.max(b11.start + 0.35, climax.start_s - 0.08);
-  const ruleMaxDur = Math.max(0.10, climax.silence_start_s - ruleStart - 0.12);
-  const ruleAnimDur = Math.min(0.20, ruleMaxDur);
-
+  // Frame-exact 25fps lock: crimson rule slashes on hard music cutoff (29.465s -> f737 = 29.48s),
+  // "FREEZES." lands on exact VO onset (29.545s -> f739 = 29.56s) and settles completely by 29.72s (f743)
+  // so f744..f775 (and 100% of 30.000-31.000s dead silence) has exact 0px motion!
+  const ruleStart = Math.max(b11.start + 0.35, climax.silence_cut_s);
   tl.fromTo(
     '#impact-crimson-rule',
     { scaleX: 0 },
-    { scaleX: 1, duration: ruleAnimDur, ease: 'power4.out' },
+    { scaleX: 1, duration: 0.16, ease: 'power4.out' },
     ruleStart
   );
 
-  const impactStart = Math.min(climax.start_s, climax.silence_start_s - 0.18);
-  const impactDur = Math.min(0.16, Math.max(0.08, climax.silence_start_s - impactStart - 0.06));
+  const impactStart = Math.min(climax.start_s, climax.silence_start_s - 0.24);
   tl.fromTo(
     '#impact-freezes',
-    { opacity: 0, scale: 1.03 },
-    { opacity: 1, scale: 1, duration: impactDur, ease: 'power4.out' },
+    { opacity: 0, scale: 1.025 },
+    { opacity: 1, scale: 1, duration: 0.14, ease: 'power4.out' },
     impactStart
   );
 
-  // Spatial Join #4A vertical crimson extension begins ONLY AFTER dead silence ends!
+  // Spatial Join #4A vertical crimson extension begins ONLY AFTER dead silence ends (31.000s = f775)!
   tl.fromTo(
     '#join4a-crimson-drop',
     { scaleY: 0, opacity: 1 },
@@ -504,11 +499,17 @@ export function registerArchiveTimeline(tl, gsap, timings) {
     climax.silence_end_s
   );
 
-  // Silently uncover the 1988 Dossier in Zone C off-screen before Beat 19 full-sheet pull-back
+  // Silently restore 1988 Dossier in Zone C off-screen before Beat 19 full-sheet pull-back
   tl.fromTo(
     '#dead-silence-card',
     { opacity: 1 },
-    { opacity: 0, duration: 0.25, ease: 'none', immediateRender: false },
+    { opacity: 0, duration: 0.001, ease: 'steps(1)', immediateRender: false },
+    b19.start - 0.35
+  );
+  tl.fromTo(
+    '#dossier-desk-card, #dossier-content, #dossier-timeline-svg, .dossier-substrate',
+    { opacity: 0 },
+    { opacity: 1, duration: 0.001, ease: 'steps(1)', immediateRender: false },
     b19.start - 0.35
   );
 
@@ -532,8 +533,8 @@ export function registerArchiveTimeline(tl, gsap, timings) {
   tl.fromTo(
     '#thesis-hl',
     { scaleX: 0 },
-    { scaleX: 1, duration: 0.55, ease: 'power2.out' },
-    b20.start + 0.05
+    { scaleX: 1, duration: 0.58, ease: 'power2.out' },
+    b20.start + 0.12
   );
 
   tl.fromTo(

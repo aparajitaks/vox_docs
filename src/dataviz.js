@@ -55,7 +55,7 @@ function buildOilDotsSvgMarkup() {
       );
       if (isHormuz) {
         litCircles.push(
-          `<circle id="oil-dot-lit-${idStr}" cx="${cx}" cy="${cy}" r="${radius}" fill="#E99E22" />`
+          `<circle id="oil-dot-lit-${idStr}" cx="${cx}" cy="${cy}" r="${radius}" fill="#E99E22" stroke="#29231B" stroke-opacity="0.28" stroke-width="1.5" />`
         );
       }
     }
@@ -66,7 +66,7 @@ function buildOilDotsSvgMarkup() {
 function buildLngSegmentsSvgMarkup() {
   const segs = [];
   const startX = 112;
-  const y = 710;
+  const y = 696;
   const w = 46;
   const h = 54;
   const gap = 8;
@@ -101,11 +101,11 @@ export function mountDataViz({ dotsRoot, bypassRoot }) {
         <!-- Vertical Axis Rule Continuing Down from Beat 11 Crimson Rule (Spatial Join #4A) -->
         <line id="join4a-axis" x1="740" y1="0" x2="740" y2="1080" stroke="#2D291C" stroke-opacity="0.26" stroke-width="2.5" />
 
-        <!-- Left Editorial Stat Column -->
+        <!-- Left Editorial Stat Column (Title-Safe x=112 >= 96) -->
         <g id="oil-header-block">
           <text x="112" y="182" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" font-size="116" letter-spacing="-2" fill="#29231B" class="tabular-nums">20M</text>
           <text x="112" y="232" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="26" letter-spacing="4" fill="#383838">BARRELS PER DAY</text>
-          <text x="112" y="282" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="22" fill="#565656">Each dot = 1% of global daily oil demand</text>
+          <text x="112" y="284" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="24" fill="#383838">Each dot = 1% of global daily oil demand</text>
         </g>
 
         <!-- Beat 13 Vox Yellow 20% Callout -->
@@ -117,28 +117,28 @@ export function mountDataViz({ dotsRoot, bypassRoot }) {
           <text x="112" y="458" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#29231B">One in every five barrels consumed</text>
         </g>
 
-        <line id="oil-lng-divider" x1="112" y1="514" x2="668" y2="514" stroke="#2D291C" stroke-opacity="0.30" stroke-width="1.8" />
+        <line id="oil-lng-divider" x1="112" y1="504" x2="668" y2="504" stroke="#2D291C" stroke-opacity="0.30" stroke-width="1.8" />
 
         <!-- Beat 14 Paired LNG Metric Sub-Block -->
         <g id="lng-subblock">
-          <text x="112" y="566" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" font-size="21" letter-spacing="3.5" fill="#0A6E91">LIQUEFIED NATURAL GAS (LNG)</text>
-          <text x="112" y="660" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" font-size="82" fill="#29231B" class="tabular-nums">20%</text>
-          <text x="298" y="628" font-family="Georgia, 'Times New Roman', serif" font-size="25" fill="#383838">of global LNG trade</text>
-          <text x="298" y="660" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#565656">Primarily Qatar • Zero alternate route</text>
+          <text x="112" y="554" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" font-size="21" letter-spacing="3.5" fill="#0A6E91">LIQUEFIED NATURAL GAS (LNG)</text>
+          <text x="112" y="646" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" font-size="82" fill="#29231B" class="tabular-nums">20%</text>
+          <text x="298" y="614" font-family="Georgia, 'Times New Roman', serif" font-size="25" fill="#383838">of global LNG trade</text>
+          <text x="298" y="646" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="21" fill="#383838">Primarily Qatar • Zero alternate route</text>
 
           <g id="lng-segments-group">
             ${buildLngSegmentsSvgMarkup()}
           </g>
-          <rect id="lng-20-frame" x="106" y="704" width="112" height="66" fill="none" stroke="#29231B" stroke-width="3" />
+          <rect id="lng-20-frame" x="106" y="690" width="112" height="66" fill="none" stroke="#29231B" stroke-width="3" />
         </g>
 
         <!-- Right 10x10 Deterministic Orthogonal Matrix (100 Circles #oil-dot-00..99) -->
         <g id="oil-matrix-group">
           ${buildOilDotsSvgMarkup()}
-          <rect id="oil-20-frame" x="816" y="762" width="862" height="162" fill="none" stroke="#FDF001" stroke-width="7" />
+          <rect id="oil-20-frame" x="816" y="762" width="862" height="162" fill="none" stroke="#FDF001" stroke-width="7.5" filter="url(#dv-card-shadow)" />
         </g>
 
-        <text x="1824" y="1034" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" fill="#565656">Source: U.S. Energy Information Administration (EIA), IEA</text>
+        <text x="1824" y="1034" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#383838" opacity="0.85">Source: U.S. Energy Information Administration (EIA), IEA</text>
       </svg>
 
       <!-- True-RGBA Engraved Editorial Cutouts -->
@@ -219,7 +219,7 @@ export function mountDataViz({ dotsRoot, bypassRoot }) {
           </g>
         </g>
 
-        <text x="1760" y="1032" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" fill="#565656">Source: U.S. EIA / IEA Chokepoint Analysis</text>
+        <text x="1760" y="1032" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#383838" opacity="0.85">Source: U.S. EIA / IEA Chokepoint Analysis</text>
       </svg>
     `;
     bypassRoot.appendChild(overlay);

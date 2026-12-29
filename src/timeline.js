@@ -30,7 +30,7 @@ export const TIMINGS = {
     join1_start: 7.60,
     join1_end: 9.60,
     join2_start: 17.20,
-    join2_end: 19.40,
+    join2_end: 18.88,
     join3_start: 24.80,
     join3_end: 26.80,
     join4a_start: 31.00,

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vox Documentary r02 — Live Browser Preview</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #141311;
+      color: #EFECE4;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 18px;
+      gap: 14px;
+    }
+    .stage-wrap {
+      position: relative;
+      width: min(94vw, calc((100vh - 120px) * 16 / 9));
+      aspect-ratio: 16 / 9;
+      background: #EFECE4;
+      box-shadow: 0 20px 56px rgba(0, 0, 0, 0.65);
+      overflow: hidden;
+      border: 1px solid #35312B;
+    }
+    iframe {
+      width: 1920px;
+      height: 1080px;
+      border: 0;
+      transform-origin: 0 0;
+      display: block;
+    }
+    .controls {
+      width: min(94vw, calc((100vh - 120px) * 16 / 9));
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: #1E1C19;
+      border: 1px solid #35312B;
+      padding: 10px 16px;
+    }
+    button {
+      background: #E5DA00;
+      color: #29231B;
+      border: 0;
+      padding: 8px 18px;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    button.sec {
+      background: #2C2925;
+      color: #EFECE4;
+    }
+    input[type="range"] {
+      flex: 1;
+      accent-color: #E5DA00;
+      cursor: pointer;
+    }
+    .readout {
+      font-variant-numeric: tabular-nums;
+      font-size: 13px;
+      font-weight: 700;
+      color: #EFECE4;
+      min-width: 168px;
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+  <div class="stage-wrap" id="wrap">
+    <iframe id="stage" src="./index.html" title="HyperFrames Composition"></iframe>
+  </div>
+  <div class="controls">
+    <button id="btn-play">Play</button>
+    <button id="btn-restart" class="sec">Restart</button>
+    <button id="btn-climax" class="sec">Jump Climax (28.5s)</button>
+    <input id="scrub" type="range" min="0" max="60" step="0.04" value="0" />
+    <div class="readout" id="readout">00.00s / 60.00s • f0000</div>
+  </div>
+  <audio id="audio" src="./audio/master_audio.mp3" preload="auto"></audio>
+  <script>
+    const wrap = document.getElementById("wrap");
+    const iframe = document.getElementById("stage");
+    const audio = document.getElementById("audio");
+    const btnPlay = document.getElementById("btn-play");
+    const btnRestart = document.getElementById("btn-restart");
+    const btnClimax = document.getElementById("btn-climax");
+    const scrub = document.getElementById("scrub");
+    const readout = document.getElementById("readout");
+
+    function fitStage() {
+      const s = wrap.clientWidth / 1920;
+      iframe.style.transform = `scale(${s})`;
+    }
+    window.addEventListener("resize", fitStage);
+    fitStage();
+
+    function seekTo(t) {
+      const clamped = Math.max(0, Math.min(60, Number(t) || 0));
+      if (iframe.contentWindow && typeof iframe.contentWindow.__setTime === "function") {
+        iframe.contentWindow.__setTime(clamped);
+      }
+      scrub.value = clamped.toFixed(2);
+      const f = Math.min(1499, Math.round(clamped * 25));
+      readout.textContent = `${clamped.toFixed(2).padStart(5, "0")}s / 60.00s • f${String(f).padStart(4, "0")}`;
+    }
+
+    function tick() {
+      if (!audio.paused) {
+        seekTo(audio.currentTime);
+        requestAnimationFrame(tick);
+      }
+    }
+
+    btnPlay.addEventListener("click", async () => {
+      if (audio.paused) {
+        if (audio.currentTime >= 59.95) audio.currentTime = 0;
+        await audio.play();
+        btnPlay.textContent = "Pause";
+        requestAnimationFrame(tick);
+      } else {
+        audio.pause();
+        btnPlay.textContent = "Play";
+      }
+    });
+
+    btnRestart.addEventListener("click", async () => {
+      audio.currentTime = 0;
+      seekTo(0);
+      await audio.play();
+      btnPlay.textContent = "Pause";
+      requestAnimationFrame(tick);
+    });
+
+    btnClimax.addEventListener("click", async () => {
+      audio.currentTime = 28.5;
+      seekTo(28.5);
+      await audio.play();
+      btnPlay.textContent = "Pause";
+      requestAnimationFrame(tick);
+    });
+
+    scrub.addEventListener("input", () => {
+      const t = parseFloat(scrub.value);
+      audio.currentTime = t;
+      seekTo(t);
+    });
+
+    audio.addEventListener("ended", () => {
+      btnPlay.textContent = "Play";
+      seekTo(59.96);
+    });
+
+    iframe.addEventListener("load", () => seekTo(0));
+  </script>
+</body>
+</html>

@@ -1,0 +1,1070 @@
+{
+  "startedAt": "2026-12-29T11:35:13.840Z",
+  "finishedAt": "2026-12-29T11:36:02.148Z",
+  "allPassed": true,
+  "gates": {
+    "hyperframesCheckZeroErrors": true,
+    "hyperframesLintZeroErrors": true,
+    "zeroConsoleErrors": true,
+    "zeroPageErrors": true,
+    "zeroFailedRequests": true,
+    "opaqueRootEfece4": true,
+    "timelineExact60s": true,
+    "zeroCssTransitionsOrKeyframes": true,
+    "zeroTextClipping": true,
+    "zeroTextCollisions": true,
+    "climaxFreezeZeroPixels": true,
+    "beat10StrobeActive": true,
+    "backwardSeekDeterministic": true,
+    "audioMasterAndSilenceVerified": true
+  },
+  "hyperframes": {
+    "skipped": true,
+    "check": {
+      "ok": true
+    },
+    "lint": {
+      "ok": true
+    }
+  },
+  "audio": {
+    "wordTimingsFound": true,
+    "wordTimingsPath": "audio/word_timings.json",
+    "audioFound": true,
+    "audioPath": "audio/master_audio.mp3",
+    "climaxExpected": {
+      "word": "FREEZES.",
+      "start_s": 29.545,
+      "end_s": 30,
+      "silence_cut_s": 29.465,
+      "silence_start_s": 30,
+      "silence_end_s": 31,
+      "silence_duration_s": 1
+    },
+    "ffprobe": {
+      "duration_s": 60,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bit_rate": 256210,
+      "codec": "mp3",
+      "size_bytes": 1921580
+    },
+    "loudness": {
+      "integrated_lufs": -13,
+      "lra_lu": 2.2,
+      "true_peak_dbtp": -1.9
+    },
+    "silencesAtMinus45dB": [
+      {
+        "start_s": 29.997,
+        "end_s": 31.003,
+        "duration_s": 1.006
+      },
+      {
+        "start_s": 59.394,
+        "end_s": 60,
+        "duration_s": 0.606
+      }
+    ],
+    "silencesAtMinus60dB": [
+      {
+        "start_s": 29.999,
+        "end_s": 31.003,
+        "duration_s": 1.004
+      }
+    ],
+    "climaxSilenceMatch": {
+      "matched": true,
+      "threshold_db": -60,
+      "detected": {
+        "start_s": 29.999,
+        "end_s": 31.003,
+        "duration_s": 1.004
+      },
+      "start_drift_ms": -1,
+      "end_drift_ms": 3
+    },
+    "ok": true,
+    "issues": []
+  },
+  "runtime": {
+    "engine": "native-cdp (Google Chrome)",
+    "rootOk": true,
+    "rootInfo": {
+      "found": true,
+      "compositionId": "hormuz-explainer",
+      "dataStart": "0",
+      "dataDuration": "60",
+      "dataWidth": "1920",
+      "dataHeight": "1080",
+      "dataFps": "25",
+      "backgroundColor": "rgb(239, 236, 228)",
+      "opacity": "1",
+      "overflow": "hidden",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    "timelineOk": true,
+    "timelineInfo": {
+      "hasTimelinesObj": true,
+      "timelineKeys": [
+        "hormuz-explainer"
+      ],
+      "hasHormuzTimeline": true,
+      "duration": 60,
+      "totalDuration": 60,
+      "paused": true,
+      "hasSetTime": true
+    },
+    "imgCount": 16,
+    "svgImageCount": 0,
+    "brokenImages": [],
+    "missingSvgImageFiles": [],
+    "cssDeterminismViolations": [],
+    "audios": [
+      {
+        "id": "master-audio",
+        "src": "./audio/master_audio.mp3",
+        "dataStart": "0",
+        "dataDuration": "60"
+      }
+    ],
+    "consoleErrors": [],
+    "consoleWarnings": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  "climaxFreezeCheck": {
+    "climaxWord": "FREEZES.",
+    "tImpactOnset": 29.545,
+    "frameImpactOnset": 739,
+    "tImpact": 29.92,
+    "tFreezeStart": 30.1,
+    "tFreezeEnd": 30.9,
+    "impactOnsetSha256": "1ceea175bc8dbef2c9dc95b2317c9175b4f60b1e8e78c95b1093676602326a66",
+    "impactOnsetTexts": [
+      "Block those four miles, and global energy"
+    ],
+    "impactSha256": "6d4f408ab5e9968f25948867a8d464b27b535ce1c4deb1b076814443420bde29",
+    "freezeStartSha256": "6d4f408ab5e9968f25948867a8d464b27b535ce1c4deb1b076814443420bde29",
+    "freezeEndSha256": "6d4f408ab5e9968f25948867a8d464b27b535ce1c4deb1b076814443420bde29",
+    "hashesIdentical": true,
+    "changedPixels": 0,
+    "hasImpactTextInFreeze": true,
+    "impactTexts": [
+      "Block those four miles, and global energy",
+      "FREEZES."
+    ],
+    "freezeTexts": [
+      "Block those four miles, and global energy",
+      "FREEZES."
+    ],
+    "ok": true
+  },
+  "strobeLivenessCheck": {
+    "plates": [
+      {
+        "index": 0,
+        "t": 27.68,
+        "sha256": "a26c178bbd6f8861636435f8f425549f1a500840f1f2546bc1525647fb9fe9cc"
+      },
+      {
+        "index": 1,
+        "t": 27.88,
+        "sha256": "c74659a44df8a1e2bef49f4024e8ff3760be48f548415a51984291aca88f764d"
+      },
+      {
+        "index": 2,
+        "t": 28.08,
+        "sha256": "499fed670f3dec3d2263b6533abf8cb5cd07fa9399e3befa88c6dec986bbb157"
+      },
+      {
+        "index": 3,
+        "t": 28.28,
+        "sha256": "048ca36964ec7ac77bd63984095cdf94440b54595e3b10b4d3634a43fceaf031"
+      },
+      {
+        "index": 4,
+        "t": 28.48,
+        "sha256": "3eb0048eda11034b8fe094d81434ca17973e9ea1b42fbbaf9f7f0424447f9a3c"
+      }
+    ],
+    "distinctCount": 5,
+    "ok": true
+  },
+  "backwardDeterminismCheck": {
+    "targetBeat": 2,
+    "t": 4.8,
+    "originalSha256": "88518738b944244c865052eb2e3e9654d00cc42508c111337e4c06128a8ef55e",
+    "reseekSha256": "88518738b944244c865052eb2e3e9654d00cc42508c111337e4c06128a8ef55e",
+    "changedPixels": 0,
+    "ok": true
+  },
+  "textAuditSummary": {
+    "totalClipping": 0,
+    "totalCollisions": 0
+  },
+  "frames": [
+    {
+      "beat": 1,
+      "badge": "B01",
+      "tag": null,
+      "label": "Archival Broadsheet Hook",
+      "t": 1.6,
+      "frame": 40,
+      "isJoinMidpoint": false,
+      "pngPath": "qa/r02_frames/b01_t1_60.png",
+      "sha256": "8d22addd0ded4817322294f6ab85eeb58a3f7f06f861dd15f29c062ce91f7a3a",
+      "audit": {
+        "t": 1.6,
+        "visibleTextCount": 13,
+        "occludedUnderOverlayCount": 1,
+        "svgTextCount": 0,
+        "htmlTextCount": 13,
+        "visibleTextsSample": [
+          "Maritime Brief",
+          "Global Energy Dispatch",
+          "Persian Gulf",
+          "Oil Markets Brace Over",
+          "21-Mile Chokepoint",
+          "LONDON — Global crude benchmarks surged in early trading after maritime insurers",
+          "Nearly every major Gulf exporter relies on this single waterway, leaving commerc",
+          "Shipping registries report dozens of Very Large Crude Carriers queueing off Fuja",
+          "Archival: Kharg Oil Terminal (1967)",
+          "Crude supertankers loading inside the Persian Gulf must exit through the 21-mile",
+          "WASHINGTON — Energy analysts at the U.S. Energy Information Administration noted",
+          "Even full deployment of overland Arabian pipelines would offset only a fraction ",
+          "Meanwhile, liquefied natural gas tankers departing Qatar possess zero pipeline a"
+        ],
+        "worldTransform": "matrix(1, 0, 0, 1, 0, 0)",
+        "clipping": [],
+        "joinTransitEdge": [],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 2,
+      "badge": "B02",
+      "tag": null,
+      "label": "Multiply #E5DA00 Sweep",
+      "t": 4.8,
+      "frame": 120,
+      "isJoinMidpoint": false,
+      "pngPath": "qa/r02_frames/b02_t4_80.png",
+      "sha256": "88518738b944244c865052eb2e3e9654d00cc42508c111337e4c06128a8ef55e",
+      "audit": {
+        "t": 4.8,
+        "visibleTextCount": 21,
+        "occludedUnderOverlayCount": 1,
+        "svgTextCount": 0,
+        "htmlTextCount": 21,
+        "visibleTextsSample": [
+          "Maritime Brief",
+          "Global Energy Dispatch",
+          "Persian Gulf",
+          "Oil Markets Brace Over",
+          "21-Mile Chokepoint"
+        ],
+        "worldTransform": "matrix(1, 0, 0, 1, 0, 0)",
+        "clipping": [],
+        "joinTransitEdge": [],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 3,
+      "badge": "B03",
+      "tag": "JOIN #1 ->",
+      "label": "Column Rules Isolate",
+      "t": 6.8,
+      "frame": 170,
+      "isJoinMidpoint": false,
+      "pngPath": "qa/r02_frames/b03_t6_80.png",
+      "sha256": "720bd0e7c4b7cb1114a77a24f7cd80c8987e977ec47b6731248ca647215d4ad0",
+      "audit": {
+        "t": 6.8,
+        "visibleTextCount": 21,
+        "occludedUnderOverlayCount": 3,
+        "svgTextCount": 0,
+        "htmlTextCount": 21,
+        "visibleTextsSample": [
+          "Maritime Brief",
+          "Global Energy Dispatch",
+          "Persian Gulf",
+          "Oil Markets Brace Over",
+          "21-Mile Chokepoint"
+        ],
+        "worldTransform": "matrix(1, 0, 0, 1, 0, 0)",
+        "clipping": [],
+        "joinTransitEdge": [],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 4,
+      "badge": "B04",
+      "tag": "JOIN #1 MID",
+      "label": "JOIN #1: Rules -> Graticules",
+      "t": 8.6,
+      "frame": 215,
+      "isJoinMidpoint": true,
+      "pngPath": "qa/r02_frames/b04_t8_60.png",
+      "sha256": "800967c03fa17e6404ad4043d5b25e7645bd5749664489362e594c11e6960487",
+      "audit": {
+        "t": 8.6,
+        "visibleTextCount": 19,
+        "occludedUnderOverlayCount": 3,
+        "svgTextCount": 5,
+        "htmlTextCount": 14,
+        "visibleTextsSample": [
+          "30°N",
+          "25°N",
+          "50°E",
+          "PERSIAN GULF",
+          "SAUDI ARABIA",
+          "Global Energy Dispatch",
+          "Persian Gulf",
+          "Oil Markets Brace Over",
+          "21-Mile Chokepoint"
+        ],
+        "worldTransform": "matrix(1, 0, 0, 1, -960, 0)",
+        "clipping": [],
+        "joinTransitEdge": [
+          {
+            "kind": "html-text",
+            "selector": "span.broadsheet-brand",
+            "text": "Global Energy Dispatch",
+            "opacity": 1,
+            "edges": [
+              "left:-230.3"
+            ],
+            "rect": {
+              "left": -230.3,
+              "top": 129,
+              "right": 247.9,
+              "bottom": 155,
+              "width": 478.2,
+              "height": 26
+            }
+          },
+          {
+            "kind": "html-text",
+            "selector": "span",
+            "text": "Oil Markets Brace Over",
+            "opacity": 1,
+            "edges": [
+              "left:-400.1"
+            ],
+            "rect": {
+              "left": -400.1,
+              "top": 210,
+              "right": 400.1,
+              "bottom": 287,
+              "width": 800.2,
+              "height": 77
+            }
+          },
+          {
+            "kind": "html-text",
+            "selector": "span",
+            "text": "21-Mile Chokepoint",
+            "opacity": 1,
+            "edges": [
+              "left:-334.2"
+            ],
+            "rect": {
+              "left": -334.2,
+              "top": 294.3,
+              "right": 334.3,
+              "bottom": 371.3,
+              "width": 668.5,
+              "height": 77
+            }
+          }
+        ],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 5,
+      "badge": "B05",
+      "tag": null,
+      "label": "Six Gulf Producers + Arcs",
+      "t": 13.4,
+      "frame": 335,
+      "isJoinMidpoint": false,
+      "pngPath": "qa/r02_frames/b05_t13_40.png",
+      "sha256": "ee15ca8dc67179c1b6c8745701ce8efb70c09b3984db6bf64c118ba3b4cda00e",
+      "audit": {
+        "t": 13.4,
+        "visibleTextCount": 16,
+        "occludedUnderOverlayCount": 1,
+        "svgTextCount": 16,
+        "htmlTextCount": 0,
+        "visibleTextsSample": [
+          "30°N",
+          "25°N",
+          "50°E",
+          "55°E",
+          "60°E",
+          "PERSIAN GULF",
+          "GULF OF OMAN",
+          "IRAN",
+          "SAUDI ARABIA",
+          "OMAN",
+          "IRAQ",
+          "KUWAIT",
+          "QATAR",
+          "U.A.E.",
+          "6 PRODUCERS • 1 MARITIME EXIT",
+          "Maps: Natural Earth 50m"
+        ],
+        "worldTransform": "matrix(1, 0, 0, 1, -1920, 0)",
+        "clipping": [],
+        "joinTransitEdge": [],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 6,
+      "badge": "B06",
+      "tag": "JOIN #2 ->",
+      "label": "Iran vs Musandam Pinch",
+      "t": 16.2,
+      "frame": 405,
+      "isJoinMidpoint": false,
+      "pngPath": "qa/r02_frames/b06_t16_20.png",
+      "sha256": "a9319df958aa87e9d87d203da0cc9ccdf10ffb12a9ca347988bf0da005117867",
+      "audit": {
+        "t": 16.2,
+        "visibleTextCount": 17,
+        "occludedUnderOverlayCount": 1,
+        "svgTextCount": 17,
+        "htmlTextCount": 0,
+        "visibleTextsSample": [
+          "30°N",
+          "25°N",
+          "50°E",
+          "55°E",
+          "60°E",
+          "PERSIAN GULF",
+          "GULF OF OMAN",
+          "IRAN",
+          "SAUDI ARABIA",
+          "OMAN",
+          "IRAQ",
+          "KUWAIT",
+          "QATAR",
+          "U.A.E.",
+          "NORTHERN SHORE",
+          "Musandam Peninsula",
+          "Maps: Natural Earth 50m"
+        ],
+        "worldTransform": "matrix(1, 0, 0, 1, -1920, 0)",
+        "clipping": [],
+        "joinTransitEdge": [],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 7,
+      "badge": "B07",
+      "tag": "21 MI LOCK",
+      "label": "JOIN #2: 21-Mile Caliper Lock",
+      "t": 19.2,
+      "frame": 480,
+      "isJoinMidpoint": false,
+      "pngPath": "qa/r02_frames/b07_t19_20.png",
+      "sha256": "5411cb7b8c1c2295409991bf3b0ac40c93828a67932e0be85145ac9c22a62acf",
+      "audit": {
+        "t": 19.2,
+        "visibleTextCount": 6,
+        "occludedUnderOverlayCount": 1,
+        "svgTextCount": 6,
+        "htmlTextCount": 0,
+        "visibleTextsSample": [
+          "IRAN",
+          "Qeshm Is.",
+          "OMAN",
+          "Musandam Peninsula",
+          "21 MILES",
+          "~39 km at narrowest pinch"
+        ],
+        "worldTransform": "matrix(2.85, 0, 0, 2.85, -8117.25, -970.5)",
+        "clipping": [],
+        "joinTransitEdge": [],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 8,
+      "badge": "B08",
+      "tag": "JOIN #3 ->",
+      "label": "Twin 2-Mile IMO Lanes",
+      "t": 23.2,
+      "frame": 580,
+      "isJoinMidpoint": false,
+      "pngPath": "qa/r02_frames/b08_t23_20.png",
+      "sha256": "626654c4f492470838ce3bbefe95c535332d888f1538624cae8c86351b59c790",
+      "audit": {
+        "t": 23.2,
+        "visibleTextCount": 4,
+        "occludedUnderOverlayCount": 1,
+        "svgTextCount": 4,
+        "htmlTextCount": 0,
+        "visibleTextsSample": [
+          "INBOUND 2 MI",
+          "2-MI BUFFER",
+          "OUTBOUND 2 MI",
+          "Source: IMO / U.S. EIA"
+        ],
+        "worldTransform": "matrix(2.85, 0, 0, 2.85, -8117.25, -970.5)",
+        "clipping": [],
+        "joinTransitEdge": [],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 9,
+      "badge": "B09",
+      "tag": "JOIN #3 MID",
+      "label": "JOIN #3: Lane -> 1988 Dossier",
+      "t": 25.8,
+      "frame": 645,
+      "isJoinMidpoint": true,
+      "pngPath": "qa/r02_frames/b09_t25_80.png",
+      "sha256": "aee8969f56efdb032392b72a8f60d729b893e551d2a17c6510cba56e1201ca24",
+      "audit": {
+        "t": 25.8,
+        "visibleTextCount": 2,
+        "occludedUnderOverlayCount": 1,
+        "svgTextCount": 0,
+        "htmlTextCount": 2,
+        "visibleTextsSample": [
+          "File 88-0418",
+          "Maritime escort corridor • 1984–1988"
+        ],
+        "worldTransform": "matrix(1.925, 0, 0, 1.925, -5978.62, -485.25)",
+        "clipping": [],
+        "joinTransitEdge": [
+          {
+            "kind": "html-text",
+            "selector": "div.dossier-desk-card-sub",
+            "text": "Maritime escort corridor • 1984–1988",
+            "opacity": 0.72,
+            "edges": [
+              "right:2090.8"
+            ],
+            "rect": {
+              "left": 1596.7,
+              "top": 357.1,
+              "right": 2090.8,
+              "bottom": 403.6,
+              "width": 494.1,
+              "height": 46.5
+            }
+          }
+        ],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 10,
+      "badge": "B10",
+      "tag": "STROBE 5f",
+      "label": "5-Frame Archival Strobe (4/5)",
+      "t": 28.2,
+      "frame": 705,
+      "isJoinMidpoint": false,
+      "pngPath": "qa/r02_frames/b10_t28_20.png",
+      "sha256": "499fed670f3dec3d2263b6533abf8cb5cd07fa9399e3befa88c6dec986bbb157",
+      "audit": {
+        "t": 28.2,
+        "visibleTextCount": 3,
+        "occludedUnderOverlayCount": 11,
+        "svgTextCount": 0,
+        "htmlTextCount": 3,
+        "visibleTextsSample": [
+          "1988",
+          "Operation Praying Mantis • April 18",
+          "U.S. Navy / NARA PD"
+        ],
+        "worldTransform": "matrix(1, 0, 0, 1, -3840, 0)",
+        "clipping": [],
+        "joinTransitEdge": [],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 11,
+      "badge": "B11",
+      "tag": "DEAD SILENCE",
+      "label": "CLIMAX FREEZE (0px Motion)",
+      "t": 30.5,
+      "frame": 763,
+      "isJoinMidpoint": false,
+      "pngPath": "qa/r02_frames/b11_t30_50.png",
+      "sha256": "6d4f408ab5e9968f25948867a8d464b27b535ce1c4deb1b076814443420bde29",
+      "audit": {
+        "t": 30.5,
+        "visibleTextCount": 2,
+        "occludedUnderOverlayCount": 1,
+        "svgTextCount": 0,
+        "htmlTextCount": 2,
+        "visibleTextsSample": [
+          "Block those four miles, and global energy",
+          "FREEZES."
+        ],
+        "worldTransform": "matrix(1, 0, 0, 1, -3840, 0)",
+        "clipping": [],
+        "joinTransitEdge": [],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 12,
+      "badge": "B12",
+      "tag": "JOIN #4A MID",
+      "label": "JOIN #4A: Rule -> 10x10 Grid",
+      "t": 31.7,
+      "frame": 793,
+      "isJoinMidpoint": true,
+      "pngPath": "qa/r02_frames/b12_t31_70.png",
+      "sha256": "b1d4f43edf1ddf9e7cb832b5e83587a13ebb35d9e651613d2d49a04e6292c8c0",
+      "audit": {
+        "t": 31.7,
+        "visibleTextCount": 4,
+        "occludedUnderOverlayCount": 1,
+        "svgTextCount": 3,
+        "htmlTextCount": 1,
+        "visibleTextsSample": [
+          "20M",
+          "BARRELS PER DAY",
+          "Each dot = 1% of global daily oil demand",
+          "FREEZES."
+        ],
+        "worldTransform": "matrix(1, 0, 0, 1, -3840, -540)",
+        "clipping": [],
+        "joinTransitEdge": [
+          {
+            "kind": "html-text",
+            "selector": "div#impact-freezes",
+            "text": "FREEZES.",
+            "opacity": 1,
+            "edges": [
+              "top:-25.5"
+            ],
+            "rect": {
+              "left": 528,
+              "top": -25.5,
+              "right": 1392,
+              "bottom": 151.5,
+              "width": 864.1,
+              "height": 177
+            }
+          }
+        ],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 13,
+      "badge": "B13",
+      "tag": null,
+      "label": "20/100 Dots + Vox Yellow Frame",
+      "t": 36.4,
+      "frame": 910,
+      "isJoinMidpoint": false,
+      "pngPath": "qa/r02_frames/b13_t36_40.png",
+      "sha256": "18e950ac400eac32115f7982cd97a2a095944eaacb1dded9dbed2f1e77abef77",
+      "audit": {
+        "t": 36.4,
+        "visibleTextCount": 6,
+        "occludedUnderOverlayCount": 1,
+        "svgTextCount": 6,
+        "htmlTextCount": 0,
+        "visibleTextsSample": [
+          "20M",
+          "BARRELS PER DAY",
+          "Each dot = 1% of global daily oil demand",
+          "20% OF EARTH",
+          "One in every five barrels consumed",
+          "Source: U.S. Energy Information Administration (EIA), IEA"
+        ],
+        "worldTransform": "matrix(1, 0, 0, 1, -3840, -1080)",
+        "clipping": [],
+        "joinTransitEdge": [],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 14,
+      "badge": "B14",
+      "tag": null,
+      "label": "20% Global LNG Trade (Qatar)",
+      "t": 39.6,
+      "frame": 990,
+      "isJoinMidpoint": false,
+      "pngPath": "qa/r02_frames/b14_t39_60.png",
+      "sha256": "eb9469ca7a564a690be165f3600e924f70949d15b9261d7db0dbaf45b65b529c",
+      "audit": {
+        "t": 39.6,
+        "visibleTextCount": 10,
+        "occludedUnderOverlayCount": 1,
+        "svgTextCount": 10,
+        "htmlTextCount": 0,
+        "visibleTextsSample": [
+          "20M",
+          "BARRELS PER DAY",
+          "Each dot = 1% of global daily oil demand",
+          "20% OF EARTH",
+          "One in every five barrels consumed",
+          "LIQUEFIED NATURAL GAS (LNG)",
+          "20%",
+          "of global LNG trade",
+          "Primarily Qatar • Zero alternate route",
+          "Source: U.S. Energy Information Administration (EIA), IEA"
+        ],
+        "worldTransform": "matrix(1, 0, 0, 1, -3840, -1080)",
+        "clipping": [],
+        "joinTransitEdge": [],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 15,
+      "badge": "B15",
+      "tag": "JOIN #4B ->",
+      "label": "84% Eastward to Asia Arc",
+      "t": 43,
+      "frame": 1075,
+      "isJoinMidpoint": false,
+      "pngPath": "qa/r02_frames/b15_t43_00.png",
+      "sha256": "b75f53ae6130b32c5ff8c250f8298d1ac399fd6fd66f13adcb67110f99cca863",
+      "audit": {
+        "t": 43,
+        "visibleTextCount": 9,
+        "occludedUnderOverlayCount": 1,
+        "svgTextCount": 9,
+        "htmlTextCount": 0,
+        "visibleTextsSample": [
+          "HORMUZ",
+          "INDIA",
+          "CHINA",
+          "S. KOREA",
+          "84%",
+          "BOUND",
+          "FOR ASIA",
+          "China • India • Japan • South Korea",
+          "Source: U.S. EIA (2024)"
+        ],
+        "worldTransform": "matrix(1, 0, 0, 1, -1920, -1080)",
+        "clipping": [],
+        "joinTransitEdge": [],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 16,
+      "badge": "B16",
+      "tag": "JOIN #4B MID",
+      "label": "JOIN #4B: Arabian Bypass Pull",
+      "t": 45.1,
+      "frame": 1128,
+      "isJoinMidpoint": true,
+      "pngPath": "qa/r02_frames/b16_t45_10.png",
+      "sha256": "aae58be003886d5b06fdbfed412aa46025c1421cd0ad713760567e04a4063029",
+      "audit": {
+        "t": 45.1,
+        "visibleTextCount": 10,
+        "occludedUnderOverlayCount": 1,
+        "svgTextCount": 10,
+        "htmlTextCount": 0,
+        "visibleTextsSample": [
+          "HORMUZ",
+          "INDIA",
+          "84%",
+          "BOUND",
+          "FOR ASIA",
+          "China • India • Japan • South Korea",
+          "Source: U.S. EIA (2024)",
+          "SAUDI ARABIA",
+          "PERSIAN GULF",
+          "HORMUZ CLOSED"
+        ],
+        "worldTransform": "matrix(1, 0, 0, 1, -960, -1080)",
+        "clipping": [],
+        "joinTransitEdge": [
+          {
+            "kind": "svg-text",
+            "selector": "text",
+            "text": "SAUDI ARABIA",
+            "opacity": 0.62,
+            "edges": [
+              "left:-269.8"
+            ],
+            "rect": {
+              "left": -269.8,
+              "top": 591,
+              "right": 69.8,
+              "bottom": 631,
+              "width": 339.6,
+              "height": 40
+            }
+          }
+        ],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 17,
+      "badge": "B17",
+      "tag": null,
+      "label": "Dashed-Leader Bypass Table",
+      "t": 50.2,
+      "frame": 1255,
+      "isJoinMidpoint": false,
+      "pngPath": "qa/r02_frames/b17_t50_20.png",
+      "sha256": "be07510e790c0bcbddcba3784db5ae3c9b71d85542b8d301d77911540f503bc3",
+      "audit": {
+        "t": 50.2,
+        "visibleTextCount": 0,
+        "occludedUnderOverlayCount": 12,
+        "svgTextCount": 0,
+        "htmlTextCount": 0,
+        "visibleTextsSample": [],
+        "worldTransform": "matrix(1, 0, 0, 1, 0, -1080)",
+        "clipping": [],
+        "joinTransitEdge": [],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 18,
+      "badge": "B18",
+      "tag": null,
+      "label": "~16M+ Stranded Gap + 0 LNG",
+      "t": 53.6,
+      "frame": 1340,
+      "isJoinMidpoint": false,
+      "pngPath": "qa/r02_frames/b18_t53_60.png",
+      "sha256": "8b6c35e21cc513d0f15fab4a9ef3315c4bdedb3f4d0b9bdebac50fe8609619ed",
+      "audit": {
+        "t": 53.6,
+        "visibleTextCount": 0,
+        "occludedUnderOverlayCount": 16,
+        "svgTextCount": 0,
+        "htmlTextCount": 0,
+        "visibleTextsSample": [],
+        "worldTransform": "matrix(1, 0, 0, 1, 0, -1080)",
+        "clipping": [],
+        "joinTransitEdge": [],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 19,
+      "badge": "B19",
+      "tag": "PULL-BACK",
+      "label": "One Sheet of Paper Pull-Back",
+      "t": 56.6,
+      "frame": 1415,
+      "isJoinMidpoint": false,
+      "pngPath": "qa/r02_frames/b19_t56_60.png",
+      "sha256": "80fd75bafc6368517a9de17bf361c01401b3c6adfee922cc6909e355532b3983",
+      "audit": {
+        "t": 56.6,
+        "visibleTextCount": 53,
+        "occludedUnderOverlayCount": 25,
+        "svgTextCount": 31,
+        "htmlTextCount": 22,
+        "visibleTextsSample": [
+          "30°N",
+          "25°N",
+          "50°E",
+          "55°E",
+          "60°E",
+          "PERSIAN GULF",
+          "GULF OF OMAN",
+          "IRAN",
+          "SAUDI ARABIA",
+          "OMAN",
+          "Maps: Natural Earth 50m",
+          "20M",
+          "BARRELS PER DAY",
+          "Each dot = 1% of global daily oil demand",
+          "20% OF EARTH",
+          "One in every five barrels consumed",
+          "LIQUEFIED NATURAL GAS (LNG)",
+          "20%",
+          "of global LNG trade",
+          "Primarily Qatar • Zero alternate route",
+          "Source: U.S. Energy Information Administration (EIA), IEA",
+          "HORMUZ",
+          "INDIA",
+          "CHINA",
+          "S. KOREA"
+        ],
+        "worldTransform": "matrix(0.3334, 0, 0, 0.3334, 0, 179.874)",
+        "clipping": [],
+        "joinTransitEdge": [],
+        "collisions": []
+      }
+    },
+    {
+      "beat": 20,
+      "badge": "B20",
+      "tag": "FINAL f1499",
+      "label": "Final Frame: Thesis & Ledger",
+      "t": 59.96,
+      "frame": 1499,
+      "isJoinMidpoint": false,
+      "pngPath": "qa/r02_frames/b20_t59_96.png",
+      "sha256": "8ce37f568f93ff95a56c108321ce2cf160db843869f605e0a9641f26b9406207",
+      "audit": {
+        "t": 59.96,
+        "visibleTextCount": 4,
+        "occludedUnderOverlayCount": 1,
+        "svgTextCount": 0,
+        "htmlTextCount": 4,
+        "visibleTextsSample": [
+          "The Strait of Hormuz • 60s Editorial Explainer",
+          "Why 21 Miles Control Global Oil",
+          "21 Miles",
+          "Data: U.S. EIA, IEA • Maps: Natural Earth 50m • Archival: U.S. Navy & NASA (PD)"
+        ],
+        "worldTransform": "matrix(1, 0, 0, 1, 0, -2160)",
+        "clipping": [],
+        "joinTransitEdge": [],
+        "collisions": []
+      }
+    }
+  ],
+  "settledPostJoinChecks": [
+    {
+      "name": "post-join-1-gulf",
+      "pngPath": "qa/r02_frames/settled_post-join-1-gulf.png",
+      "t": 10.2,
+      "visibleTextCount": 11,
+      "occludedUnderOverlayCount": 1,
+      "svgTextCount": 11,
+      "htmlTextCount": 0,
+      "visibleTextsSample": [
+        "30°N",
+        "25°N",
+        "50°E",
+        "55°E",
+        "60°E",
+        "PERSIAN GULF",
+        "GULF OF OMAN",
+        "IRAN",
+        "SAUDI ARABIA",
+        "OMAN",
+        "Maps: Natural Earth 50m"
+      ],
+      "worldTransform": "matrix(1, 0, 0, 1, -1920, 0)",
+      "clipping": [],
+      "joinTransitEdge": [],
+      "collisions": []
+    },
+    {
+      "name": "post-join-2-caliper",
+      "pngPath": "qa/r02_frames/settled_post-join-2-caliper.png",
+      "t": 20.2,
+      "visibleTextCount": 6,
+      "occludedUnderOverlayCount": 1,
+      "svgTextCount": 6,
+      "htmlTextCount": 0,
+      "visibleTextsSample": [
+        "IRAN",
+        "Qeshm Is.",
+        "OMAN",
+        "Musandam Peninsula",
+        "21 MILES",
+        "~39 km at narrowest pinch"
+      ],
+      "worldTransform": "matrix(2.85, 0, 0, 2.85, -8117.25, -970.5)",
+      "clipping": [],
+      "joinTransitEdge": [],
+      "collisions": []
+    },
+    {
+      "name": "post-join-3-dossier",
+      "pngPath": "qa/r02_frames/settled_post-join-3-dossier.png",
+      "t": 27,
+      "visibleTextCount": 10,
+      "occludedUnderOverlayCount": 1,
+      "svgTextCount": 3,
+      "htmlTextCount": 7,
+      "visibleTextsSample": [
+        "1984",
+        "TANKER WAR TIMELINE",
+        "1988",
+        "File 88-0418",
+        "Strait of Hormuz",
+        "Maritime escort corridor • 1984–1988",
+        "1988 • TANKER WAR",
+        "Operation Earnest Will",
+        "U.S. naval convoys & mine warfare inside the Hormuz shipping lanes",
+        "U.S. Navy / NARA PD"
+      ],
+      "worldTransform": "matrix(1, 0, 0, 1, -3840, 0)",
+      "clipping": [],
+      "joinTransitEdge": [],
+      "collisions": []
+    },
+    {
+      "name": "post-join-4a-dots",
+      "pngPath": "qa/r02_frames/settled_post-join-4a-dots.png",
+      "t": 33.6,
+      "visibleTextCount": 4,
+      "occludedUnderOverlayCount": 1,
+      "svgTextCount": 4,
+      "htmlTextCount": 0,
+      "visibleTextsSample": [
+        "20M",
+        "BARRELS PER DAY",
+        "Each dot = 1% of global daily oil demand",
+        "Source: U.S. Energy Information Administration (EIA), IEA"
+      ],
+      "worldTransform": "matrix(1, 0, 0, 1, -3840, -1080)",
+      "clipping": [],
+      "joinTransitEdge": [],
+      "collisions": []
+    },
+    {
+      "name": "post-join-4b-arabia",
+      "pngPath": "qa/r02_frames/settled_post-join-4b-arabia.png",
+      "t": 47,
+      "visibleTextCount": 10,
+      "occludedUnderOverlayCount": 1,
+      "svgTextCount": 10,
+      "htmlTextCount": 0,
+      "visibleTextsSample": [
+        "SAUDI ARABIA",
+        "RED SEA",
+        "PERSIAN GULF",
+        "HORMUZ CLOSED",
+        "PETROLINE → RED SEA",
+        "Saudi East–West crude pipeline (Yanbu)",
+        "FUJAIRAH → GULF OF OMAN",
+        "UAE Habshan–Fujairah bypass (ADCOP)",
+        "OVERLAND BYPASS PIPELINES",
+        "Maps: Natural Earth 50m • Pipeline Routes: U.S. EIA"
+      ],
+      "worldTransform": "matrix(1, 0, 0, 1, 0, -1080)",
+      "clipping": [],
+      "joinTransitEdge": [],
+      "collisions": []
+    }
+  ],
+  "outputs": {
+    "contactSheet": "qa/r02_vox_sheet.jpg",
+    "brainCopy": "/Users/veritan/.gemini/antigravity/brain/78233917-1268-4f49-a8d2-1326225a2bc2/r02_vox_sheet.jpg",
+    "report": "qa/r02_qa_report.json"
+  }
+}
