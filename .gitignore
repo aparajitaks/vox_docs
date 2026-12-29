@@ -10,5 +10,7 @@ audio/stems/
 qa/frames/
 qa/r02_frames/
 qa/r02_strip_frames/
+qa/final_mp4_frames/
+out/
 Backup/
 *.log
