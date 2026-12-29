@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="svg-oil-dot-grid-100" width="1920" height="1080" viewBox="0 0 1920 1080">
+
+  <defs>
+    <filter id="soft-paper-shadow" x="-8%" y="-8%" width="118%" height="122%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#29231B" flood-opacity="0.14"/>
+    </filter>
+    <filter id="subtle-card-shadow" x="-6%" y="-6%" width="114%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#29231B" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#EFECE4"/>
+
+  <!-- Vertical Axis Rule Continuing Down from Beat 11 Crimson Freeze (Join #4A) -->
+  <line id="join4a-axis" x1="712" y1="0" x2="712" y2="1080" stroke="#2D291C" stroke-opacity="0.28" stroke-width="2.5"/>
+
+  <!-- Left Editorial Stat Column (Live Editable Text) -->
+  <g id="oil-stats-col">
+    <text x="172" y="198" font-family="'Helvetica Neue', Inter, Arial, sans-serif" font-weight="800" font-size="112" letter-spacing="-2" fill="#29231B">20M</text>
+    <text x="172" y="248" font-family="'Helvetica Neue', Inter, Arial, sans-serif" font-weight="700" font-size="28" letter-spacing="4" fill="#383838">BARRELS PER DAY</text>
+    <text x="172" y="302" font-family="Georgia, 'Source Serif 4', serif" font-style="italic" font-size="24" fill="#565656">Each dot = 1% of global daily oil demand</text>
+
+    <!-- Vox Yellow 1-in-5 Callout Pill -->
+    <g id="oil-share-callout" filter="url(#subtle-card-shadow)">
+      <rect x="172" y="356" width="446" height="92" fill="#FDF001"/>
+      <text x="196" y="418" font-family="'Helvetica Neue', Inter, Arial, sans-serif" font-weight="800" font-size="48" letter-spacing="1" fill="#29231B">20% OF EARTH</text>
+    </g>
+    <text x="172" y="492" font-family="Georgia, 'Source Serif 4', serif" font-size="28" fill="#29231B">One in every five barrels consumed</text>
+
+    <line x1="172" y1="564" x2="626" y2="564" stroke="#2D291C" stroke-opacity="0.3" stroke-width="1.8"/>
+
+    <!-- Paired LNG Metric Sub-Block (Beat 14) -->
+    <g id="lng-subblock">
+      <text x="172" y="622" font-family="'Helvetica Neue', Inter, Arial, sans-serif" font-weight="800" font-size="22" letter-spacing="3.5" fill="#11A0D1">LIQUEFIED NATURAL GAS (LNG)</text>
+      <text x="172" y="718" font-family="'Helvetica Neue', Inter, Arial, sans-serif" font-weight="800" font-size="84" fill="#29231B">20%</text>
+      <text x="364" y="684" font-family="Georgia, 'Source Serif 4', serif" font-size="26" fill="#383838">of global LNG trade</text>
+      <text x="364" y="718" font-family="Georgia, 'Source Serif 4', serif" font-style="italic" font-size="22" fill="#565656">Mostly Qatar • Zero detour</text>
+      <rect id="lng-seg-0" x="172" y="790" width="38" height="58" fill="#11A0D1" fill-opacity="0.96"/>
+      <rect id="lng-seg-1" x="218" y="790" width="38" height="58" fill="#11A0D1" fill-opacity="0.96"/>
+      <rect id="lng-seg-2" x="264" y="790" width="38" height="58" fill="#565656" fill-opacity="0.22"/>
+      <rect id="lng-seg-3" x="310" y="790" width="38" height="58" fill="#565656" fill-opacity="0.22"/>
+      <rect id="lng-seg-4" x="356" y="790" width="38" height="58" fill="#565656" fill-opacity="0.22"/>
+      <rect id="lng-seg-5" x="402" y="790" width="38" height="58" fill="#565656" fill-opacity="0.22"/>
+      <rect id="lng-seg-6" x="448" y="790" width="38" height="58" fill="#565656" fill-opacity="0.22"/>
+      <rect id="lng-seg-7" x="494" y="790" width="38" height="58" fill="#565656" fill-opacity="0.22"/>
+      <rect id="lng-seg-8" x="540" y="790" width="38" height="58" fill="#565656" fill-opacity="0.22"/>
+      <rect id="lng-seg-9" x="586" y="790" width="38" height="58" fill="#565656" fill-opacity="0.22"/>
+      <rect x="166" y="784" width="96" height="70" fill="none" stroke="#29231B" stroke-width="3"/>
+    </g>
+  </g>
+
+  <!-- Right 10x10 Orthogonal Data-Dot Matrix (100 Individual Circles) -->
+  <g id="oil-matrix-group">
+      <circle id="oil-dot-00" data-active="0" cx="800" cy="152" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-01" data-active="0" cx="882" cy="152" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-02" data-active="0" cx="964" cy="152" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-03" data-active="0" cx="1046" cy="152" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-04" data-active="0" cx="1128" cy="152" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-05" data-active="0" cx="1210" cy="152" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-06" data-active="0" cx="1292" cy="152" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-07" data-active="0" cx="1374" cy="152" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-08" data-active="0" cx="1456" cy="152" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-09" data-active="0" cx="1538" cy="152" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-10" data-active="0" cx="800" cy="234" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-11" data-active="0" cx="882" cy="234" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-12" data-active="0" cx="964" cy="234" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-13" data-active="0" cx="1046" cy="234" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-14" data-active="0" cx="1128" cy="234" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-15" data-active="0" cx="1210" cy="234" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-16" data-active="0" cx="1292" cy="234" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-17" data-active="0" cx="1374" cy="234" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-18" data-active="0" cx="1456" cy="234" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-19" data-active="0" cx="1538" cy="234" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-20" data-active="0" cx="800" cy="316" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-21" data-active="0" cx="882" cy="316" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-22" data-active="0" cx="964" cy="316" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-23" data-active="0" cx="1046" cy="316" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-24" data-active="0" cx="1128" cy="316" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-25" data-active="0" cx="1210" cy="316" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-26" data-active="0" cx="1292" cy="316" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-27" data-active="0" cx="1374" cy="316" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-28" data-active="0" cx="1456" cy="316" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-29" data-active="0" cx="1538" cy="316" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-30" data-active="0" cx="800" cy="398" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-31" data-active="0" cx="882" cy="398" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-32" data-active="0" cx="964" cy="398" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-33" data-active="0" cx="1046" cy="398" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-34" data-active="0" cx="1128" cy="398" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-35" data-active="0" cx="1210" cy="398" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-36" data-active="0" cx="1292" cy="398" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-37" data-active="0" cx="1374" cy="398" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-38" data-active="0" cx="1456" cy="398" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-39" data-active="0" cx="1538" cy="398" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-40" data-active="0" cx="800" cy="480" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-41" data-active="0" cx="882" cy="480" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-42" data-active="0" cx="964" cy="480" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-43" data-active="0" cx="1046" cy="480" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-44" data-active="0" cx="1128" cy="480" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-45" data-active="0" cx="1210" cy="480" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-46" data-active="0" cx="1292" cy="480" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-47" data-active="0" cx="1374" cy="480" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-48" data-active="0" cx="1456" cy="480" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-49" data-active="0" cx="1538" cy="480" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-50" data-active="0" cx="800" cy="562" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-51" data-active="0" cx="882" cy="562" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-52" data-active="0" cx="964" cy="562" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-53" data-active="0" cx="1046" cy="562" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-54" data-active="0" cx="1128" cy="562" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-55" data-active="0" cx="1210" cy="562" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-56" data-active="0" cx="1292" cy="562" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-57" data-active="0" cx="1374" cy="562" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-58" data-active="0" cx="1456" cy="562" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-59" data-active="0" cx="1538" cy="562" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-60" data-active="0" cx="800" cy="644" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-61" data-active="0" cx="882" cy="644" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-62" data-active="0" cx="964" cy="644" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-63" data-active="0" cx="1046" cy="644" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-64" data-active="0" cx="1128" cy="644" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-65" data-active="0" cx="1210" cy="644" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-66" data-active="0" cx="1292" cy="644" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-67" data-active="0" cx="1374" cy="644" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-68" data-active="0" cx="1456" cy="644" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-69" data-active="0" cx="1538" cy="644" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-70" data-active="0" cx="800" cy="726" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-71" data-active="0" cx="882" cy="726" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-72" data-active="0" cx="964" cy="726" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-73" data-active="0" cx="1046" cy="726" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-74" data-active="0" cx="1128" cy="726" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-75" data-active="0" cx="1210" cy="726" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-76" data-active="0" cx="1292" cy="726" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-77" data-active="0" cx="1374" cy="726" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-78" data-active="0" cx="1456" cy="726" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-79" data-active="0" cx="1538" cy="726" r="24" fill="#565656" fill-opacity="0.26"/>
+      <circle id="oil-dot-80" data-active="1" cx="800" cy="808" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-81" data-active="1" cx="882" cy="808" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-82" data-active="1" cx="964" cy="808" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-83" data-active="1" cx="1046" cy="808" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-84" data-active="1" cx="1128" cy="808" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-85" data-active="1" cx="1210" cy="808" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-86" data-active="1" cx="1292" cy="808" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-87" data-active="1" cx="1374" cy="808" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-88" data-active="1" cx="1456" cy="808" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-89" data-active="1" cx="1538" cy="808" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-90" data-active="1" cx="800" cy="890" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-91" data-active="1" cx="882" cy="890" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-92" data-active="1" cx="964" cy="890" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-93" data-active="1" cx="1046" cy="890" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-94" data-active="1" cx="1128" cy="890" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-95" data-active="1" cx="1210" cy="890" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-96" data-active="1" cx="1292" cy="890" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-97" data-active="1" cx="1374" cy="890" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-98" data-active="1" cx="1456" cy="890" r="24" fill="#E99E22" fill-opacity="1.0"/>
+      <circle id="oil-dot-99" data-active="1" cx="1538" cy="890" r="24" fill="#E99E22" fill-opacity="1.0"/>
+    <!-- Crisp Vox Yellow Bounding Box Framing the 20 Hormuz Dots -->
+    <rect id="oil-20-frame" x="762" y="770" width="814" height="158" fill="none" stroke="#FDF001" stroke-width="7"/>
+  </g>
+
+  <!-- Source Citation -->
+  <text x="1792" y="1028" text-anchor="end" font-family="'Helvetica Neue', Inter, Arial, sans-serif" font-size="20" fill="#565656">Source: U.S. Energy Information Administration (EIA), IEA</text>
+</svg>

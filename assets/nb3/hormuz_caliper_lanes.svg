@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="svg-hormuz-caliper-lanes" width="1920" height="1080" viewBox="0 0 1920 1080">
+
+  <defs>
+    <filter id="soft-paper-shadow" x="-8%" y="-8%" width="118%" height="122%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#29231B" flood-opacity="0.14"/>
+    </filter>
+    <filter id="subtle-card-shadow" x="-6%" y="-6%" width="114%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#29231B" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <!-- Layer 1 (Beat 07): 21-Mile Chokepoint Dimension Caliper -->
+  <g id="layer-caliper-21mi">
+    <g id="caliper-bracket" stroke="#29231B" stroke-width="5" stroke-linecap="square">
+      <line x1="990" y1="305" x2="1055" y2="595"/>
+      <line x1="958" y1="312" x2="1022" y2="298"/>
+      <line x1="1023" y1="602" x2="1087" y2="588"/>
+    </g>
+    <line id="caliper-leader" x1="1025" y1="450" x2="1142" y2="424" stroke="#29231B" stroke-width="3"/>
+    <g id="caliper-badge" filter="url(#subtle-card-shadow)">
+      <rect x="1142" y="352" width="388" height="132" fill="#FDF001" stroke="#29231B" stroke-width="3"/>
+      <text x="1336" y="424" text-anchor="middle" font-family="'Helvetica Neue', Inter, Arial, sans-serif" font-weight="800" font-size="56" letter-spacing="2" fill="#29231B">21 MILES</text>
+      <text x="1336" y="464" text-anchor="middle" font-family="Georgia, 'Source Serif 4', serif" font-style="italic" font-size="26" fill="#383838">~39 km at narrowest pinch</text>
+    </g>
+  </g>
+
+  <!-- Layer 2 (Beat 08): Decluttered Twin 2-Mile IMO Traffic Separation Scheme Lanes (Outbound exits at exact y=540 midline for Join #3!) -->
+  <g id="layer-imo-lanes">
+    <path id="lane-inbound" d="M 80,740 Q 700,415 1110,425 Q 1470,435 1920,468" fill="none" stroke="#11A0D1" stroke-width="24" stroke-opacity="0.92" stroke-linecap="round"/>
+    <path id="lane-buffer" d="M 80,780 Q 700,460 1110,470 Q 1470,482 1920,504" fill="none" stroke="#CC1A08" stroke-width="5" stroke-dasharray="16 12"/>
+    <path id="lane-outbound" d="M 80,820 Q 700,505 1110,515 Q 1470,530 1920,540" fill="none" stroke="#E99E22" stroke-width="24" stroke-opacity="0.96" stroke-linecap="round"/>
+
+    <!-- Clean Borderless Hairline Callouts (Live Editable Text) -->
+    <g id="lane-callouts">
+      <line x1="1180" y1="410" x2="1260" y2="256" stroke="#29231B" stroke-width="2.6"/>
+      <circle cx="1180" cy="410" r="6" fill="#11A0D1"/>
+      <text x="1276" y="264" font-family="'Helvetica Neue', Inter, Arial, sans-serif" font-weight="800" font-size="30" letter-spacing="2.5" fill="#29231B">INBOUND  2 MI</text>
+
+      <line x1="1450" y1="548" x2="1504" y2="778" stroke="#29231B" stroke-width="2.6"/>
+      <circle cx="1450" cy="548" r="6" fill="#E99E22"/>
+      <text x="1420" y="820" font-family="'Helvetica Neue', Inter, Arial, sans-serif" font-weight="800" font-size="30" letter-spacing="2.5" fill="#29231B">OUTBOUND  2 MI</text>
+
+      <line x1="435" y1="628" x2="368" y2="500" stroke="#CC1A08" stroke-width="2.6"/>
+      <circle cx="435" cy="628" r="6" fill="#CC1A08"/>
+      <text x="128" y="492" font-family="'Helvetica Neue', Inter, Arial, sans-serif" font-weight="800" font-size="26" letter-spacing="2" fill="#CC1A08">2-MI BUFFER</text>
+
+      <text x="1848" y="1032" text-anchor="end" font-family="'Helvetica Neue', Inter, Arial, sans-serif" font-size="20" fill="#29231B" opacity="0.72">Source: IMO / U.S. EIA</text>
+    </g>
+  </g>
+</svg>
